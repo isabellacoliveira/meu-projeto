@@ -1,0 +1,74 @@
+.timeline {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  padding: 40px;
+  overflow-x: auto;
+  background-color: #fff;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: #ff6600; /* linha laranja */
+  z-index: 0;
+}
+
+.timeline-item {
+  position: relative;
+  background-color: #fff;
+  border: 2px solid #ff6600;
+  border-radius: 16px;
+  padding: 20px;
+  width: 260px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+.timeline-marker {
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ff6600;
+  color: #fff;
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.timeline-content h3 {
+  font-size: 1rem;
+  color: #000d3c;
+  margin-bottom: 6px;
+}
+
+.timeline-content .company {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.timeline-content ul {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.icons {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.tech-icon {
+  width: 26px;
+  height: 26px;
+}

@@ -3,8 +3,10 @@ import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 import './styles.css'
 import { Outlet, useNavigate } from 'react-router-dom';
-import Logo from '../../assets/logo.png'
+import loguinho from '../../assets/loguinho.png';
 import Principal from '../principal';
+import { ItauTimeline } from '../timeline/itau/ui';
+import { AdditionToDeliveries } from '../addition-to-deliveries/ui';
 
 function Inicio() {
   const navigate = useNavigate();
@@ -14,20 +16,27 @@ function Inicio() {
       <Navbar expand="lg" className="custom-navbar">
         <Container>
           <Navbar.Brand onClick={() => navigate('/')}>
-            <img src={Logo} alt="" />
+            <img src={loguinho} alt="" className="loguinho" />
           </Navbar.Brand>
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
           <Navbar.Collapse id="basic-navbar-nav">
             <Nav className="me-auto">
-              <Nav.Link onClick={() => navigate('destaques')} className='botoes'>Destaques Tech 2024</Nav.Link>
-              <Nav.Link onClick={() => navigate('entregas')} className='botoes'>Entregas Técnicas/Contribuições</Nav.Link>
-              <Nav.Link onClick={() => navigate('skills')} className='botoes'>Skills</Nav.Link>
-              <Nav.Link onClick={() => navigate('trajetoria')} className='botoes'>Profissional</Nav.Link>
+              <Nav.Link onClick={() => navigate('destaques')} className='botoes'>Squad Auto</Nav.Link>
+              <Nav.Link onClick={() => navigate('entregas')} className='botoes'>Entregas Técnicas</Nav.Link>
+              <Nav.Link onClick={() => navigate('skills')} className='botoes'>Evolução 2025</Nav.Link>
+              <Nav.Link onClick={() => navigate('skills')} className='botoes'>Palestras/Apresentações</Nav.Link> {/*itau/fora */}
+              <Nav.Link onClick={() => navigate('skills')} className='botoes'>Mentorias</Nav.Link> {/* front/pdi/angular */}
+              <Nav.Link onClick={() => navigate('trajetoria')} className='botoes'>Linha do Tempo</Nav.Link> {/* academica/profissional/itau */}
+              
             </Nav>
           </Navbar.Collapse>
         </Container>
       </Navbar>
       <Principal />
+      {/* <ProfessionalTimeline /> */}
+      <ItauTimeline />
+      <AdditionToDeliveries />
+      {/* <AcademicTimeline /> */}
       <Outlet />
     </>
   );

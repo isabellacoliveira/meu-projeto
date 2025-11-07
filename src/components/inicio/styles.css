@@ -1,13 +1,15 @@
-.custom-navbar {
-  background-color: #000d3c;
-}
-
 .botoes {
   background-color: #ffffff !important;
   color: #000000 !important;
   margin: 3px 3px 3px 3px;
   border-radius: 10px;
   font-size: 14px;
+  border: 2px solid rgb(56, 55, 55); 
+}
+
+.loguinho{
+  width: 40px;
+  height: 40px;
 }
 
 .botoes:hover {

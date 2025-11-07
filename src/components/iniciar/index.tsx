@@ -41,7 +41,7 @@ export default function Iniciar() {
 
     return (
         <>
-            <div>
+            {/* <div>
                 <h4 className='titulo'>Minhas Contribuições</h4>
                 <div>
                     <div>
@@ -124,7 +124,7 @@ export default function Iniciar() {
                         </div>
                     </div>
                 </div>
-            </div>
+            </div> */}
         </>
     )
 }

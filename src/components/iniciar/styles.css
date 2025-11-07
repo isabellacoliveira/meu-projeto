@@ -2,8 +2,15 @@
   border-radius: 50%;
   width: 300px;
   height: 300px;
-  border: 5px solid #fff;
   margin-right: 40px;
+  border: 4px solid rgb(56, 55, 55);
+}
+
+.banners {
+  width: 100%;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
 }
 
 @keyframes pulse {
@@ -23,15 +30,20 @@
 }
 
 .fundo {
-  background-color: #000d3c;
-  padding: 20px 20px 20px 20px;
+  background-image: url('../../assets/fundo-new.png'); /* caminho da imagem */
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: contain; /* ou 'cover' se quiser preencher tudo */
+  padding: 20px;
   display: flex;
   flex-direction: row;
-  color: #fff;
   justify-content: center;
-  height: 100%;
+  align-items: center;
+  height: 100vh;
+  color: #fff;
   font-family: "Courier New", Courier, monospace;
 }
+
 
 @keyframes typing {
   0% {
@@ -58,6 +70,7 @@
 .typing-text {
   display: inline-block;
   white-space: nowrap;
+  color: rgb(56, 55, 55);
   overflow: hidden;
   font-size: 30px;
   border-right: 2px solid black; /* Cursor effect */
@@ -67,10 +80,12 @@
 
 .cargo {
   background-color: #fff;
+  border: 2px solid rgb(56, 55, 55); /* Cursor effect */
   border-radius: 8px;
   text-align: center;
   color: black;
   padding: 8px 8px 8px 8px;
+  width: 400px;
 }
 
 .skills {
@@ -185,6 +200,7 @@
     width: 220px;
     height: 220px;
     margin: 30px 10px 10px 10px;
+    border: 4px solid #ff6600;
   }
 
   .typing-text {
