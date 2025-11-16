@@ -1,53 +1,53 @@
 import { useEffect, useState } from "react";
 import "./styles.css";
 import { content } from "../../../../data/content";
-import { CareerItem } from "../interface/academic-timeline.interface";
+
+interface AcademicItem {
+  year: string;
+  institution: string;
+  logo: string;
+  course: string;
+  description: string;
+}
 
 export function AcademicTimeline() {
-  const [careerTimeline, setCareerTimeline] = useState<CareerItem[]>([]);
+  const [academicTimeline, setAcademicTimeline] = useState<AcademicItem[]>([]);
 
   useEffect(() => {
-    setCareerTimeline(content.professional_timeline.career);
+    setAcademicTimeline(content.academic_background);
   }, []);
 
   return (
     <>
-      <h2>{content.professional_timeline.title}</h2>
-      <div className="timeline">
-        {careerTimeline.map((item) => (
-          <div className="timeline-item" key={item.identificator}>
-            <div className="timeline-marker">
-              <span className="timeline-year">{item.year}</span>
-            </div>
+      <div className="content">
+        <h2>Formação Acadêmica</h2>
 
-            <div className="timeline-content">
-              <h3>{item.position}</h3>
-              <p className="company">{item.company}</p>
+        <div className="timeline">
+          {academicTimeline.map((item, index) => (
+            <div className="timeline-item" key={index}>
+              <div className="timeline-marker">
+                <span className="timeline-year">{item.year}</span>
+              </div>
 
-              <ul>
-                {item.description.map((desc, i) => (
-                  <li key={i}>{desc}</li>
-                ))}
-              </ul>
+              <div className="timeline-content">
+                <h3>{item.course}</h3>
+                <p className="company">{item.institution}</p>
 
-              <div className="icons">
-                {item.technologies.map((tech) => (
-                  <div key={tech.identificator} className="tech">
+                <p>{item.description}</p>
+
+                {item.logo && (
+                  <div className="icons">
                     <img
-                      src={
-                        tech.image ||
-                        `/assets/${tech.description.toLowerCase()}.svg`
-                      }
-                      alt={tech.description}
+                      src={item.logo}
+                      alt={item.institution}
                       className="tech-icon"
                     />
-                    <span>{tech.description}</span>
                   </div>
-                ))}
+                )}
               </div>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
     </>
   );

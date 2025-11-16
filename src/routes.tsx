@@ -5,6 +5,7 @@ import Trajetoria from "./components/trajetoria";
 import Skills from "./components/skills";
 import Destaques from "./components/destaques";
 import Rodape from "./components/rodape";
+import { Timeline } from "./components/timeline/timeline/ui";
 
 function AppRoutes() {
     return (
@@ -16,6 +17,7 @@ function AppRoutes() {
                     <Route path="/destaques" element={<Destaques />} />
                     <Route path="/skills" element={<Skills />} />
                     <Route path="/trajetoria" element={<Trajetoria />} />
+                    <Route path="/timeline" element={<Timeline />} />
                 </Route>
                 
                 <Route path="/*" element={<Destaques />} />

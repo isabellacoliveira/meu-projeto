@@ -51,19 +51,21 @@ export function AdditionToDeliveries() {
           .filter((item) => item.project !== "Nossos Objetivos")
           .map((item, index) => (
             <div className="goal-item" key={index}>
-              <h3>
-                {item.project || item.certification || item.position || "Objetivo"}
-              </h3>
-              <ul>
-                {item.description.map((desc, i) => (
-                  <li key={i}>{desc}</li>
-                ))}
-              </ul>
-              {item.comunity && (
-                <p className="timeline-comunity">
-                  <strong>Comunidade:</strong> {item.comunity}
-                </p>
-              )}
+              <div>
+                <h3>
+                  {item.project || item.certification || item.position || "Objetivo"}
+                </h3>
+                <ul>
+                  {item.description.map((desc, i) => (
+                    <li key={i}>{desc}</li>
+                  ))}
+                </ul>
+                <ul>
+                  Número de pessoas certificadas com a iniciativa: 
+                  <li>AWS Cloud Pratictioner</li>
+                </ul>
+              </div>
+              
             </div>
           ))}
       </div>
