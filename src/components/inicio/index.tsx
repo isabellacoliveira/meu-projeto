@@ -44,14 +44,15 @@ function Inicio() {
               <Nav.Link onClick={() => navigate("timeline")} className="botoes">
                 Linha do Tempo
               </Nav.Link>{" "}
+              <Nav.Link onClick={() => navigate("alem-das-entregas")} className="botoes">
+                Além das entregas
+              </Nav.Link>{" "}
               {/* academica/profissional/itau */}
             </Nav>
           </Navbar.Collapse>
         </Container>
       </Navbar>
       <Principal />
-      <Timeline />
-      <AdditionToDeliveries />
       <Outlet />
     </>
   );
