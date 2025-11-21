@@ -28,7 +28,7 @@ function Inicio() {
                 Entregas 2025
               </Nav.Link>
               <Nav.Link onClick={() => navigate("skills")} className="botoes">
-                Evolução 2025
+                Destaques 2025
               </Nav.Link>
               <Nav.Link onClick={() => navigate("skills")} className="botoes">
                 Palestras/Apresentações
