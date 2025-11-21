@@ -22,13 +22,10 @@ function Inicio() {
           <Navbar.Collapse id="basic-navbar-nav">
             <Nav className="me-auto">
               <Nav.Link
-                onClick={() => navigate("destaques")}
+                onClick={() => navigate("entregas-2025")}
                 className="botoes"
               >
-                Squad Auto
-              </Nav.Link>
-              <Nav.Link onClick={() => navigate("entregas")} className="botoes">
-                Entregas Técnicas
+                Entregas 2025
               </Nav.Link>
               <Nav.Link onClick={() => navigate("skills")} className="botoes">
                 Evolução 2025

@@ -15,7 +15,7 @@ function AppRoutes() {
                 <Route path="/" element={<Inicio />} >
                     <Route index element={<Iniciar />} />
                     <Route path="/entregas" element={<Iniciar />} />
-                    <Route path="/destaques" element={<Destaques />} />
+                    <Route path="/entregas-2025" element={<Destaques />} />
                     <Route path="/skills" element={<Skills />} />
                     <Route path="/trajetoria" element={<Trajetoria />} />
                     <Route path="/timeline" element={<Timeline />} />
