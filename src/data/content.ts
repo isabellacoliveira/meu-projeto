@@ -56,8 +56,6 @@ export const content = {
         description: "AWS Cloud Pratictioner Pratictioner",
       },
     ],
-    introduction: "Seja bem-vindo(a)! Aqui você encontra minhas entregas, conquistas e contribuições como Analista de Engenharia de TI no Itaú. Explore os tópicos acima para conhecer mais sobre minha jornada.",
-    buttonTitle: "Ver destaques de 2025"
   },
   professional_timeline: {
     title: "Trajetória Profissional",
@@ -484,5 +482,21 @@ export const content = {
   },
   other_contents: {
     footer: "Desenvolvido por Isabella",
+    buttons: [
+      { title: "Entregas 2025", routeToNavigate: "entregas-2025" },
+      { title: "Destaques 2025", routeToNavigate: "skills" },
+      { title: "Palestras/Apresentações", routeToNavigate: "skills" },
+      { title: "Mentorias", routeToNavigate: "skills" },
+      { title: "Linha do Tempo", routeToNavigate: "timeline" },
+      { title: "Além das entregas", routeToNavigate: "alem-das-entregas" },
+    ],
+    firstButton: {
+      image: Images.logoItau,
+      routeToNavigate: "/",
+      alt: "Logo do Itaú",
+    },
+    introduction:
+      "Seja bem-vindo(a)! Aqui você encontra minhas entregas, conquistas e contribuições como Analista de Engenharia de TI no Itaú. Explore os tópicos acima para conhecer mais sobre minha jornada.",
+    buttonTitle: "Ver destaques de 2025",
   },
 };

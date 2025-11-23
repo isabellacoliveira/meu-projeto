@@ -48,19 +48,7 @@ function MainBanner() {
             ))}
           </div>
         </div>
-      </div>
-
-      <div className={styles["intro-box"]}>
-        <p className={styles["intro-text"]}>
-          {content?.introduction}
-        </p>
-
-        <div className={styles["explore-container"]}>
-          <button className={styles["explore-button"]}>
-            {content?.buttonTitle}
-          </button>
-        </div>
-      </div>
+      </div>     
     </>
   );
 }

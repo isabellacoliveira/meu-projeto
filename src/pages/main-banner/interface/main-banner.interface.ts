@@ -16,9 +16,5 @@ export interface MainBannerContent {
   position: string;
   department: string;
   squad: string;
-
-  introduction: string;
-  buttonTitle: string; 
-  
   certifications: CertificationItem[];
 }
