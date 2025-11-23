@@ -1,0 +1,222 @@
+.squadTitle {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #2d2d2d;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.carouselWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 40px 0;
+}
+
+.carousel {
+  overflow: hidden;
+  width: 320px;
+}
+
+.carouselInner {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+}
+
+.carouselItem {
+  min-width: 320px;
+  display: flex;
+  justify-content: center;
+}
+
+.carouselButtons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 15px 0 5px 0;
+}
+
+.carouselBtn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  font-size: 1.4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.25s;
+  color: #ff7a00;
+}
+
+.carouselBtn:hover {
+  transform: scale(1.12);
+  background: #fff4e6;
+}
+
+.carouselBtn:active {
+  transform: scale(0.95);
+  background: #ffe0c2;
+}
+
+.carouselImageBox {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.carouselImage {
+  width: 120px;
+  height: 120px;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.academicCard {
+  min-width: 300px;
+  max-width: 380px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  scroll-snap-align: start;
+  border-left: 6px solid #ff7a00;
+  animation: fadeIn 0.3s ease-in;
+  display: flex;
+  flex-direction: row;
+}
+
+.academicTitle {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #ff7a00;
+}
+
+.academicCompany {
+  font-size: 0.95rem;
+  margin-top: 8px;
+  color: #474747;
+  line-height: 1.35rem;
+}
+
+.showButton {
+  margin: 25px auto;
+  display: block;
+  background: #ff7a00;
+  border: none;
+  padding: 14px 26px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.showButton:hover {
+  background: #e06a00;
+  transform: scale(1.03);
+}
+
+.filterContainer {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  margin: 0 auto 25px auto;
+  font-size: 1.1rem;
+  gap: 5px;
+  font-weight: 600;
+  color: #2d2d2d;
+}
+
+.select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #bfbfbf;
+  font-size: 1rem;
+  background: #fff;
+}
+
+.container {
+  width: 100%;
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 22px;
+  padding: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+  border: 5px solid #e5e5e5; 
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 7px 20px rgba(0,0,0,0.18);
+}
+
+.icon {
+  width: 180px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2d2d2d;
+  margin-bottom: 6px;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: #4b4b4b;
+  line-height: 1.35rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 500px) {
+  .carousel {
+    width: 260px;
+  }
+
+  .carouselItem {
+    min-width: 260px;
+  }
+
+  .carouselBtn {
+    font-size: 1.1rem;
+    padding: 8px 12px;
+  }
+}

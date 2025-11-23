@@ -4,7 +4,7 @@ import Navbar from 'react-bootstrap/Navbar';
 import './styles.css'
 import { Outlet, useNavigate } from 'react-router-dom';
 import Logo from '../../assets/logo.png'
-import Principal from '../principal';
+import Principal from '../../pages/principal';
 
 function Rodape() {
   const navigate = useNavigate();

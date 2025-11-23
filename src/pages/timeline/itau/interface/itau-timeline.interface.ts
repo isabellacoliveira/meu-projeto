@@ -4,5 +4,11 @@ export interface ItauTimelineItem {
   project?: string;
   certification?: string;
   description: string[];
-  comunity: string;
+  comunity?: string;
+}
+
+export interface ItauTimelineContent {
+  title: string;
+  data: ItauTimelineItem[];
+  text: string; 
 }

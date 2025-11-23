@@ -12,3 +12,15 @@ export interface Entregas {
 export interface EntregasPorSquad {
   entregasPorSquad: Entregas[]
 }
+
+export interface DeviveryData {
+  title: string; 
+  entregasPorSquad: Entregas[]; 
+  realData: RealData[];
+}
+
+export interface RealData {
+  title: string;
+  img: string,
+  contributions: string[];
+}

@@ -131,22 +131,26 @@ export const content = {
       }
     ]
   },
-  academic_background: [
-    {
-      year: "2022/2024",
-      institution: "FATEC",
-      logo: "",
-      course: "Análise e Desenvolvimento de Sistemas",
-      description: "Graduação/Tecnólogo em Análise e Desenvolvimento de Sistemas na FATEC"
-    },
-    {
-      year: "2025",
-      institution: "FIAP",
-      logo: "",
-      course: "Arquitetura e Desenvolvimento Java",
-      description: "Pós graduação na FIAP de Arquitetura e Desenvolvimento com Java"
-    }
-  ],
+  academic_background: {
+    title: "Linha do Tempo - Acadêmica",
+    academicItem: 
+    [
+      {
+        year: "2022/2024",
+        institution: "FATEC",
+        logo: "",
+        course: "Análise e Desenvolvimento de Sistemas",
+        description: "Graduação/Tecnólogo em Análise e Desenvolvimento de Sistemas na FATEC"
+      },
+      {
+        year: "2025",
+        institution: "FIAP",
+        logo: "",
+        course: "Arquitetura e Desenvolvimento Java",
+        description: "Pós graduação na FIAP de Arquitetura e Desenvolvimento com Java"
+      }
+    ],
+  },
   itau_timeline: {
     title: "Linha do Tempo - Itaú ⏳",
     data: [
@@ -194,6 +198,7 @@ export const content = {
         comunity: "Seguros PF"
       }
     ],
+    text: "Comunidade:"
   },
   professional_goals: [
     { title: "Me tornar Analista Pleno no Itaú (07/2025) – 1 ano e 1 mês", image: "conquistas_profissionais.jpeg" },

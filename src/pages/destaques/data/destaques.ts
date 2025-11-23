@@ -3,9 +3,35 @@ import acess from "../../../assets/ssi.jpg";
 import person from "../../../assets/person.png";
 import crip from "../../../assets/entregas/crip.jpg";
 import family from "../../../assets/family.jpg";
-import { EntregasPorSquad } from "../../../interfaces/card-info-data";
+import { DeviveryData } from "../../../interfaces/card-info-data";
 
-export const destaquesData: EntregasPorSquad = {
+export const destaquesData: DeviveryData = {
+  title: "Minhas contribuições ℹ️", 
+  realData: [
+    {
+      title: "Jornada Players Bank 🎮",
+      img: person,
+      contributions: [
+        "Participou da criação da PAC para a jornada de Abertura de Contas para Players Bank",
+        "Participou do processo de desenvolvimento da jornada de Players Bank, para jovens de 14 a 17 anos abrirem contas correntes no Itaú",
+      ],
+    },
+    {
+      title: "Jornada Contas para Filhos 👩‍👦",
+      img: person,
+      contributions: [
+        "Participou do desenvolvimento da jornada de abertura de contas para menores de 18 anos para o segmento Personnalité",
+        "X de conversão de clientes",
+      ],
+    },
+    {
+      title: "Jornada Auto Digital 🚓",
+      img: person,
+      contributions: [
+        "Participando da criação da jornada de aquisição e cotação de seguros para automóveis",
+      ],
+    },
+  ],
   entregasPorSquad: [
     {
       squad: "Squad Auto Digital 🚗 - Seguros PF",
@@ -77,17 +103,20 @@ export const destaquesData: EntregasPorSquad = {
         },
         {
           imgSrc: family,
-          title: "Desenvolvimento do componente genérico de coberturas e assistências",
+          title:
+            "Desenvolvimento do componente genérico de coberturas e assistências",
           description: "Colocar aqui os valores de negócios.",
         },
         {
           imgSrc: family,
-          title: "Desenvolvimento do componente genérico de listagem de assistências",
+          title:
+            "Desenvolvimento do componente genérico de listagem de assistências",
           description: "Colocar aqui os valores de negócios.",
         },
         {
           imgSrc: family,
-          title: "Criação do Pooling na etapa de revisão para o retorno do Hubin",
+          title:
+            "Criação do Pooling na etapa de revisão para o retorno do Hubin",
           description: "Colocar aqui os valores de negócios.",
         },
       ],
@@ -126,7 +155,8 @@ export const destaquesData: EntregasPorSquad = {
           imgSrc: crip,
           title:
             "[MFE Home Filhos] Implementação dos tagueamentos de Resumo da Autorização",
-          description: "Criação do tagueamento na jornada de contas para filhos",
+          description:
+            "Criação do tagueamento na jornada de contas para filhos",
         },
         {
           imgSrc: crip,
@@ -137,7 +167,8 @@ export const destaquesData: EntregasPorSquad = {
           imgSrc: crip,
           title:
             "[PAC Armazenada] Criação do e-mail de boas-vindas para Players Bank",
-          description: "Alteração no BFF de criação de e-mail para o envio do mesmo",
+          description:
+            "Alteração no BFF de criação de e-mail para o envio do mesmo",
         },
         {
           imgSrc: crip,
@@ -160,7 +191,8 @@ export const destaquesData: EntregasPorSquad = {
           imgSrc: crip,
           title:
             "[BFF Consentimento] Ajuste no endpoint de 'gravar consentimento'",
-          description: "Ajuste no endpoint de gravação de consentimento do responsável para o filho",
+          description:
+            "Ajuste no endpoint de gravação de consentimento do responsável para o filho",
         },
         {
           imgSrc: crip,

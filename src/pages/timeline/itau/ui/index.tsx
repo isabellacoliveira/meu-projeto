@@ -1,21 +1,25 @@
 import { useEffect, useState } from "react";
 import "./styles.css";
-import { content } from "../../../../data/content";
-import { ItauTimelineItem } from "../interface/itau-timeline.interface";
+import { ContentKey } from "../../../../entities/ContentKey";
+import { ItauTimelineContent } from "../interface/itau-timeline.interface";
+import { ContentService } from "../../../../shared/services/content-service/ContentService";
+
+const contentService = new ContentService();
 
 export function ItauTimeline() {
-  const [timeline, setTimeline] = useState<ItauTimelineItem[]>([]);
+  const [timelineContent, setTimelineContent] = useState<ItauTimelineContent>();
 
   useEffect(() => {
-    setTimeline(content.itau_timeline.data);
+    const data = contentService.getContent<ItauTimelineContent>(ContentKey.ITAU_TIMELINE);
+    if (data) setTimelineContent(data);
   }, []);
 
   return (
     <div className="content">
-      <h2>{content.itau_timeline?.title || "Linha do Tempo Itaú"}</h2>
+      <h2>{timelineContent?.title}</h2>
 
       <div className="timeline">
-        {timeline.map((item, index) => (
+        {timelineContent?.data.map((item, index) => (
           <div className="timeline-item" key={index}>
             <div className="timeline-marker">
               <span className="timeline-date">{item.date}</span>
@@ -23,10 +27,7 @@ export function ItauTimeline() {
 
             <div className="timeline-content">
               <h3>
-                {item.position ||
-                  item.project ||
-                  item.certification ||
-                  "Evento"}
+                {item.position || item.project || item.certification}
               </h3>
 
               <ul>
@@ -37,7 +38,7 @@ export function ItauTimeline() {
 
               {item.comunity && (
                 <p className="timeline-comunity">
-                  <strong>Comunidade:</strong> {item.comunity}
+                  <strong>{timelineContent.text}</strong> {item.comunity}
                 </p>
               )}
             </div>
