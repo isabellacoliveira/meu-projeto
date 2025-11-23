@@ -3,11 +3,11 @@ import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
 import styles from "./styles.module.css"; 
 import { Outlet, useNavigate } from "react-router-dom";
-import { ContentService } from "../../../shared/services/content-service/ContentService";
 import { useEffect, useState } from "react";
-import { ContentKey } from "../../../entities/ContentKey";
 import { HeaderButtonsContent } from "../interface/header-buttons.interface";
-import MainBanner from "../../../pages/main-banner/ui";
+import { ContentService } from "../../../../shared/services/content-service/ContentService";
+import { ContentKey } from "../../../../entities/ContentKey";
+import MainBanner from "../../../../pages/main-banner/ui";
 
 const contentService = new ContentService();
 

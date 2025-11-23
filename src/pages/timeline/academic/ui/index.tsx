@@ -35,7 +35,6 @@ export function AcademicTimeline() {
 
             <div className={styles["timeline-content"]}>
               <h3>{item.course}</h3>
-              <p className={styles.company}>{item.institution}</p>
               <p>{item.description}</p>
 
               {item.logo && (

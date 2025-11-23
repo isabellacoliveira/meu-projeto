@@ -2,9 +2,9 @@ import { Route, BrowserRouter as Router, Routes, useLocation } from "react-route
 import Destaques from "../../pages/destaques";
 import { Timeline } from "../../pages/timeline/timeline/ui";
 import { AdditionToDeliveries } from "../../pages/addition-to-deliveries/ui";
-import Footer from "../../components/rodape/ui";
-import Introduction from "../../components/introduction/ui";
-import HeaderButtonsList from "../../components/header-button-list/ui";
+import Footer from "../../widgets/rodape/ui";
+import HeaderButtonsList from "../../features/onboarding/header-button-list/ui";
+import Introduction from "../../widgets/introduction/ui";
 
 function AppRoutes() {
   const location = useLocation();

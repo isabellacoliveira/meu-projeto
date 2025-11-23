@@ -482,7 +482,7 @@ export const content = {
     footer: "Desenvolvido por Isabella",
     buttons: [
       { title: "Entregas 2025", routeToNavigate: "entregas-2025" },
-      { title: "Destaques 2025", routeToNavigate: "skills" },
+      // { title: "Destaques 2025", routeToNavigate: "skills" },
       { title: "Palestras/Apresentações", routeToNavigate: "skills" },
       { title: "Mentorias", routeToNavigate: "skills" },
       { title: "Linha do Tempo", routeToNavigate: "timeline" },
