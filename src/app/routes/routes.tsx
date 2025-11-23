@@ -1,5 +1,5 @@
 import { Route, BrowserRouter as Router, Routes } from "react-router-dom";
-import Rodape from "../../components/rodape";
+import Footer from "../../components/footer";
 import Inicio from "../../pages/inicio";
 import Iniciar from "../../pages/iniciar";
 import Destaques from "../../pages/destaques";
@@ -20,7 +20,7 @@ function AppRoutes() {
                 </Route>
                 <Route path="/*" element={<Destaques />} />
             </Routes>
-            <Rodape />
+            <Footer />
         </Router>
     );
 }

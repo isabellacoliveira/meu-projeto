@@ -1,21 +1,29 @@
-import Container from 'react-bootstrap/Container';
-import Nav from 'react-bootstrap/Nav';
-import Navbar from 'react-bootstrap/Navbar';
-import './styles.css'
-import { Outlet, useNavigate } from 'react-router-dom';
-import Logo from '../../assets/logo.png'
-import Principal from '../../pages/principal';
+import { useEffect, useState } from "react";
+import { ContentService } from "../../shared/services/content-service/ContentService";
+import { FooterContent } from "./interface/footer.interface";
+import { ContentKey } from "../../entities/ContentKey";
 
-function Rodape() {
-  const navigate = useNavigate();
+const contentService = new ContentService();
+
+function Footer() {
+  const [footer, setFooter] = useState<FooterContent>({
+    footer: "",
+  });
+
+  useEffect(() => {
+    const data = contentService.getContent<FooterContent>(
+      ContentKey.OTHER_CONTENTS
+    );
+    if (data) setFooter(data);
+  }, []);
 
   return (
     <>
-      <div className='rodape'>
-        <p>Desenvolvido por Isabella</p>
+      <div className="footer">
+        <p>{footer.footer}</p>
       </div>
     </>
   );
 }
 
-export default Rodape;
+export default Footer;

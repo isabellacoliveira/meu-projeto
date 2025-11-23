@@ -420,6 +420,9 @@ export const content = {
         ]
       }
     ]
+  }, 
+  other_contents: {
+    footer: "Desenvolvido por Isabella"
   }
 }
 
