@@ -3,15 +3,15 @@ import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
 import styles from "./styles.module.css"; 
 import { Outlet, useNavigate } from "react-router-dom";
-import MainBanner from "../main-banner/ui";
-import { ContentService } from "../../shared/services/content-service/ContentService";
+import { ContentService } from "../../../shared/services/content-service/ContentService";
 import { useEffect, useState } from "react";
-import { HeaderButtonsContent } from "./interface/header-buttons.interface";
-import { ContentKey } from "../../entities/ContentKey";
+import { ContentKey } from "../../../entities/ContentKey";
+import { HeaderButtonsContent } from "../interface/header-buttons.interface";
+import MainBanner from "../../../pages/main-banner/ui";
 
 const contentService = new ContentService();
 
-function Inicio() {
+function HeaderButtonsList() {
   const [content, setContent] = useState<HeaderButtonsContent | null>(null);
 
   const navigate = useNavigate();
@@ -63,4 +63,4 @@ function Inicio() {
   );
 }
 
-export default Inicio;
+export default HeaderButtonsList;

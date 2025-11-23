@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import "./styles.css";
+import styles from "./styles.module.css";
 import { ContentKey } from "../../../../entities/ContentKey";
 import { AcademicTimelineContent } from "../interface/academic-timeline.interface";
 import { ContentService } from "../../../../shared/services/content-service/ContentService";
@@ -21,27 +21,29 @@ export function AcademicTimeline() {
   }, []);
 
   return (
-    <div className="content">
-      <h2>{academicTimeline.title}</h2>
+    <div>
+      <div className={styles.content}>
+        <h2>{academicTimeline.title}</h2>
+      </div>
 
-      <div className="timeline">
+      <div className={styles.timeline}>
         {academicTimeline.academicItem.map((item, index) => (
-          <div className="timeline-item" key={index}>
-            <div className="timeline-marker">
-              <span className="timeline-year">{item.year}</span>
+          <div className={styles["timeline-item"]} key={index}>
+            <div className={styles["timeline-marker"]}>
+              <span className={styles["timeline-year"]}>{item.year}</span>
             </div>
 
-            <div className="timeline-content">
+            <div className={styles["timeline-content"]}>
               <h3>{item.course}</h3>
-              <p className="company">{item.institution}</p>
+              <p className={styles.company}>{item.institution}</p>
               <p>{item.description}</p>
 
               {item.logo && (
-                <div className="icons">
+                <div className={styles.icons}>
                   <img
                     src={item.logo}
                     alt={item.institution}
-                    className="tech-icon"
+                    className={styles["tech-icon"]}
                   />
                 </div>
               )}

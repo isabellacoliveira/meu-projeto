@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { ContentService } from "../../../shared/services/content-service/ContentService";
 import { FooterContent } from "../interface/footer.interface";
 import { ContentKey } from "../../../entities/ContentKey";
-import "./styles.css";
+import styles from "./styles.module.css"; // ← IMPORTANDO CSS MODULE
 
 const contentService = new ContentService();
 
@@ -19,11 +19,9 @@ function Footer() {
   }, []);
 
   return (
-    <>
-      <div className="footer">
-        <p>{footer.footer}</p>
-      </div>
-    </>
+    <div className={styles.footer}>
+      <p>{footer.footer}</p>
+    </div>
   );
 }
 

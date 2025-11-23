@@ -73,17 +73,17 @@ export const content = {
           {
             identificator: 1,
             description: "React",
-            image: "../assets/timeline/professional/react.png",
+            image: Images.reactLogo,
           },
           {
             identificator: 2,
             description: "Angular",
-            image: "../assets/timeline/professional/angular.jpg",
+            image: Images.angularLogo,
           },
           {
             identificator: 3,
             description: ".NET Core",
-            image: "../assets/timeline/professional/net.png",
+            image: Images.dotnetLogo,  
           },
         ],
       },
@@ -99,17 +99,17 @@ export const content = {
           {
             identificator: 1,
             description: "AngularJS",
-            image: "../assets/timeline/professional/angular-js.png",
+            image: Images.angularLogo,
           },
           {
             identificator: 2,
             description: "ASP.NET",
-            image: "../assets/timeline/professional/asp-net.png",
+            image: Images.aspNetLogo,
           },
           {
             identificator: 3,
             description: ".NET Core",
-            image: "../assets/timeline/professional/net.png",
+            image: Images.dotnetLogo, 
           },
         ],
       },
@@ -123,10 +123,8 @@ export const content = {
           "Atuou como engenheira de Software utilizando .NET/Microsserviços",
         ],
         technologies: [
-          { identificator: 1, description: "React", image: "" },
-          { identificator: 2, description: ".NET Core", image: "" },
-          { identificator: 3, description: "Microfrontends", image: "" },
-          { identificator: 4, description: "Microservices", image: "" },
+          { identificator: 1, description: "React", image: Images.reactLogo },
+          { identificator: 2, description: ".NET Core", image: Images.dotnetLogo },
         ],
       },
       {
@@ -140,9 +138,9 @@ export const content = {
           "Atua como engenheira de Software frontend com Angular – Seguros PF",
         ],
         technologies: [
-          { identificator: 1, description: "AWS", image: "" },
-          { identificator: 2, description: "Angular", image: "" },
-          { identificator: 3, description: "Java", image: "" },
+          { identificator: 1, description: "AWS", image: Images.awsLogo },
+          { identificator: 2, description: "Angular", image: Images.angularLogo },
+          { identificator: 3, description: "Java", image: Images.javaLogo },
         ],
       },
     ],
@@ -153,7 +151,7 @@ export const content = {
       {
         year: "2022/2024",
         institution: "FATEC",
-        logo: "",
+        logo: Images.fatecLogo,
         course: "Análise e Desenvolvimento de Sistemas",
         description:
           "Graduação/Tecnólogo em Análise e Desenvolvimento de Sistemas na FATEC",
@@ -161,7 +159,7 @@ export const content = {
       {
         year: "2025",
         institution: "FIAP",
-        logo: "",
+        logo: Images.fiapLogo,
         course: "Arquitetura e Desenvolvimento Java",
         description:
           "Pós graduação na FIAP de Arquitetura e Desenvolvimento com Java",

@@ -8,6 +8,15 @@
   width: 100%;
 }
 
+.tech-icon{
+  width: 80px;
+  margin: 0 auto;
+}
+
+.content {
+  width: 100%;
+}
+
 .timeline::before {
   content: "";
   position: absolute;
@@ -124,7 +133,7 @@ h2 {
   }
 
   .timeline::before {
-    display: none;  
+    display: none; 
   }
 
   .timeline-item {

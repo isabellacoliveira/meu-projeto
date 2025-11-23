@@ -1,3 +1,16 @@
+.content {
+  width: 100%;
+  margin: 0 20px 0 20px;
+}
+
+.title {
+  color: #1b1b1b;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
 .timeline {
   position: relative;
   display: flex;
@@ -19,9 +32,10 @@
   z-index: 0;
 }
 
-.timeline-item {
+/* TIMELINE CARD */
+.timelineItem {
   position: relative;
-  flex: 1; 
+  flex: 1;
   background: #fff;
   border: 2px solid #ec7000;
   border-radius: 12px;
@@ -37,12 +51,13 @@
   max-width: 260px;
 }
 
-.timeline-item:hover {
+.timelineItem:hover {
   transform: translateY(-4px);
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
 }
 
-.timeline-marker {
+/* MARKER */
+.timelineMarker {
   position: absolute;
   top: -18px;
   left: 50%;
@@ -56,13 +71,18 @@
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
-.timeline-content {
+.timelineDate {
+  font-weight: bold;
+}
+
+/* CONTENT */
+.timelineContent {
   display: flex;
   flex-direction: column;
   height: 100%;
 }
 
-.timeline-content h3 {
+.timelineContent h3 {
   color: #ec7000;
   font-size: 1.1rem;
   margin-top: 1rem;
@@ -70,32 +90,24 @@
   font-weight: 600;
 }
 
-.timeline-content .comunity {
-  color: #444;
-  font-size: 0.9rem;
-  margin-bottom: 1rem;
-  font-weight: 500;
-}
-
-.timeline-content ul {
+.timelineContent ul {
   list-style: disc;
   padding-left: 1.2rem;
   flex-grow: 1;
 }
 
-.timeline-content li {
+.timelineContent li {
   color: #333;
   font-size: 0.9rem;
   margin-bottom: 0.4rem;
   line-height: 1.4;
 }
 
-h2 {
-  color: #1b1b1b;
-  font-size: 1.6rem;
-  font-weight: 600;
-  margin-bottom: 2rem;
-  text-align: left;
+.timelineComunity {
+  color: #444;
+  font-size: 0.9rem;
+  margin-top: 0.7rem;
+  font-weight: 500;
 }
 
 @media (max-width: 1100px) {
@@ -103,16 +115,16 @@ h2 {
     gap: 1rem;
   }
 
-  .timeline-item {
+  .timelineItem {
     min-width: 150px;
     padding: 1rem;
   }
 
-  .timeline-content h3 {
+  .timelineContent h3 {
     font-size: 1rem;
   }
 
-  .timeline-content li {
+  .timelineContent li {
     font-size: 0.85rem;
   }
 }
@@ -124,10 +136,10 @@ h2 {
   }
 
   .timeline::before {
-    display: none; 
+    display: none;
   }
 
-  .timeline-item {
+  .timelineItem {
     width: 45%;
     min-width: 200px;
   }

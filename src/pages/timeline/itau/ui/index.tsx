@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import "./styles.css";
+import styles from "./styles.module.css";
 import { ContentKey } from "../../../../entities/ContentKey";
 import { ItauTimelineContent } from "../interface/itau-timeline.interface";
 import { ContentService } from "../../../../shared/services/content-service/ContentService";
@@ -10,22 +10,24 @@ export function ItauTimeline() {
   const [timelineContent, setTimelineContent] = useState<ItauTimelineContent>();
 
   useEffect(() => {
-    const data = contentService.getContent<ItauTimelineContent>(ContentKey.ITAU_TIMELINE);
+    const data = contentService.getContent<ItauTimelineContent>(
+      ContentKey.ITAU_TIMELINE
+    );
     if (data) setTimelineContent(data);
   }, []);
 
   return (
-    <div className="content">
-      <h2>{timelineContent?.title}</h2>
+    <div className={styles.content}>
+      <h2 className={styles.title}>{timelineContent?.title}</h2>
 
-      <div className="timeline">
+      <div className={styles.timeline}>
         {timelineContent?.data.map((item, index) => (
-          <div className="timeline-item" key={index}>
-            <div className="timeline-marker">
-              <span className="timeline-date">{item.date}</span>
+          <div className={styles.timelineItem} key={index}>
+            <div className={styles.timelineMarker}>
+              <span className={styles.timelineDate}>{item.date}</span>
             </div>
 
-            <div className="timeline-content">
+            <div className={styles.timelineContent}>
               <h3>
                 {item.position || item.project || item.certification}
               </h3>
@@ -37,8 +39,8 @@ export function ItauTimeline() {
               </ul>
 
               {item.comunity && (
-                <p className="timeline-comunity">
-                  <strong>{timelineContent.text}</strong> {item.comunity}
+                <p className={styles.timelineComunity}>
+                  <strong>{timelineContent?.text}</strong> {item.comunity}
                 </p>
               )}
             </div>
