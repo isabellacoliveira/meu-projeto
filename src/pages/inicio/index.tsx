@@ -4,9 +4,7 @@ import Navbar from "react-bootstrap/Navbar";
 import "./styles.css";
 import { Outlet, useNavigate } from "react-router-dom";
 import loguinho from "../../assets/loguinho.png";
-import Principal from "../principal";
-import { AdditionToDeliveries } from "../addition-to-deliveries/ui";
-import { Timeline } from "../timeline/timeline/ui";
+import MainBanner from "../main-banner/ui";
 
 function Inicio() {
   const navigate = useNavigate();
@@ -33,23 +31,20 @@ function Inicio() {
               <Nav.Link onClick={() => navigate("skills")} className="botoes">
                 Palestras/Apresentações
               </Nav.Link>{" "}
-              {/*itau/fora */}
               <Nav.Link onClick={() => navigate("skills")} className="botoes">
                 Mentorias
               </Nav.Link>{" "}
-              {/* front/pdi/angular */}
               <Nav.Link onClick={() => navigate("timeline")} className="botoes">
                 Linha do Tempo
               </Nav.Link>{" "}
               <Nav.Link onClick={() => navigate("alem-das-entregas")} className="botoes">
                 Além das entregas
               </Nav.Link>{" "}
-              {/* academica/profissional/itau */}
             </Nav>
           </Navbar.Collapse>
         </Container>
       </Navbar>
-      <Principal />
+      <MainBanner />
       <Outlet />
     </>
   );

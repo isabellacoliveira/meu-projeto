@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import { ContentService } from "../../shared/services/content-service/ContentService";
-import { FooterContent } from "./interface/footer.interface";
-import { ContentKey } from "../../entities/ContentKey";
+import { ContentService } from "../../../shared/services/content-service/ContentService";
+import { FooterContent } from "../interface/footer.interface";
+import { ContentKey } from "../../../entities/ContentKey";
+import "./styles.css";
 
 const contentService = new ContentService();
 

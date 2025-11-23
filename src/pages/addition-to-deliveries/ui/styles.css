@@ -6,7 +6,6 @@
   text-align: center;
 }
 
-/* --- título --- */
 .goals-title {
   font-size: 2rem;
   font-weight: bold;
@@ -22,7 +21,6 @@
   margin-left: 4px;
 }
 
-/* --- bloco principal de objetivos --- */
 .goals-highlight {
   background: linear-gradient(135deg, #f7f7f7 60%, #e5e5e5 100%);
   border: 1px solid #ff6600;
@@ -62,7 +60,6 @@
   border-bottom: none;
 }
 
-/* --- mensagem central --- */
 .central-message {
   background: linear-gradient(to right, #3a3a3a 70%, #5a5a5a 100%);
   border: 2px solid #ff6600;
@@ -92,7 +89,6 @@
   color: #ff6600;
 }
 
-/* --- cards da timeline --- */
 .goals-list {
   display: flex;
   justify-content: center;
@@ -102,7 +98,6 @@
 
 .goal-item {
   background-color: #f9f9f9;
-  /* background-color: blue; */
   border-left: 6px solid #f57c00;
   padding: 1rem;
   border-radius: 8px;

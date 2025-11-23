@@ -1,9 +1,9 @@
-import seguro from "../../../assets/seguro.png";
-import acess from "../../../assets/ssi.jpg";
-import person from "../../../assets/person.png";
-import crip from "../../../assets/entregas/crip.jpg";
-import family from "../../../assets/family.jpg";
-import { DeviveryData } from "../../../interfaces/card-info-data";
+import seguro from "../assets/seguro.png";
+import acess from "../assets/ssi.jpg";
+import person from "../assets/person.png";
+import crip from "../assets/entregas/crip.jpg";
+import family from "../assets/family.jpg";
+import { DeviveryData } from "../interfaces/card-info-data";
 
 export const destaquesData: DeviveryData = {
   title: "Minhas contribuições ℹ️", 

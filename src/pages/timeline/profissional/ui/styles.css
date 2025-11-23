@@ -8,7 +8,6 @@
   width: 100%;
 }
 
-/* linha laranja contínua */
 .timeline::before {
   content: "";
   position: absolute;
@@ -20,10 +19,9 @@
   z-index: 0;
 }
 
-/* cada card */
 .timeline-item {
   position: relative;
-  flex: 1; /* todos crescem igualmente */
+  flex: 1; 
   background: #fff;
   border: 2px solid #ec7000;
   border-radius: 12px;
@@ -44,7 +42,6 @@
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
 }
 
-/* marcador da data */
 .timeline-marker {
   position: absolute;
   top: -18px;
@@ -59,7 +56,6 @@
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
-/* conteúdo interno */
 .timeline-content {
   display: flex;
   flex-direction: column;
@@ -94,7 +90,6 @@
   line-height: 1.4;
 }
 
-/* título geral */
 h2 {
   color: #1b1b1b;
   font-size: 1.6rem;
@@ -103,7 +98,6 @@ h2 {
   text-align: left;
 }
 
-/* responsividade */
 @media (max-width: 1100px) {
   .timeline {
     gap: 1rem;
@@ -130,7 +124,7 @@ h2 {
   }
 
   .timeline::before {
-    display: none; /* remove a linha em telas muito pequenas */
+    display: none;  
   }
 
   .timeline-item {

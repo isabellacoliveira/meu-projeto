@@ -1,37 +1,41 @@
 import { useEffect, useState } from "react";
 import "./styles.css";
-import { AdditionToDeliveriesItem } from "../interface/addition-to-deliveries.interface";
-import { content } from "../../../data/content";
+import { AdditionDeliveriesContent } from "../interface/addition-to-deliveries.interface";
+import { ContentKey } from "../../../entities/ContentKey";
+import { ContentService } from "../../../shared/services/content-service/ContentService";
+
+const contentService = new ContentService();
 
 export function AdditionToDeliveries() {
-  const [timeline, setTimeline] = useState<AdditionToDeliveriesItem[]>([]);
+  const [content, setContent] = useState<AdditionDeliveriesContent | null>(null);
 
   useEffect(() => {
-    setTimeline(content.addition_deliveries.data);
+    const data = contentService.getContent<AdditionDeliveriesContent>(
+      ContentKey.ADDITION_DELIVERIES
+    );
+    if (data) {
+      setContent(data);
+    }
   }, []);
 
-  const objetivos = timeline.find(
-    (item) => item.project === "Nossos Objetivos"
-  );
+  const objetivos = content?.data.find((item) => item.project === "Nossos Objetivos");
 
   return (
     <div className="goals-container">
-      <h2 className="goals-title">
-        {content.addition_deliveries?.title || "Nossos Objetivos_"}
-      </h2>
+      <h2 className="goals-title">{content?.title || "Nossos Objetivos_"}</h2>
 
       <div className="objectives">
-        {/* Card especial central - frase principal */}
-        <div className="central-message">
-          <p>
-            <span className="white">Ser</span>{" "}
-            <span className="orange">Excelente</span> <br />
-            <span className="white">como</span>{" "}
-            <span className="orange">engenheira(o)</span>
-          </p>
-        </div>
+        {content?.centralMessage && (
+          <div className="central-message">
+            <p>
+              <span className="white">{content.centralMessage.white1}</span>{" "}
+              <span className="orange">{content.centralMessage.orange1}</span> <br />
+              <span className="white">{content.centralMessage.white2}</span>{" "}
+              <span className="orange">{content.centralMessage.orange2}</span>
+            </p>
+          </div>
+        )}
 
-        {/* Painel destacado dos objetivos principais */}
         {objetivos && (
           <div className="goals-highlight">
             <h3 className="highlight-title">{objetivos.project}</h3>
@@ -44,10 +48,8 @@ export function AdditionToDeliveries() {
         )}
       </div>
 
-
-      {/* Restante da timeline */}
       <div className="goals-list">
-        {timeline
+        {content?.data
           .filter((item) => item.project !== "Nossos Objetivos")
           .map((item, index) => (
             <div className="goal-item" key={index}>
@@ -65,7 +67,6 @@ export function AdditionToDeliveries() {
                   <li>AWS Cloud Pratictioner</li>
                 </ul>
               </div>
-              
             </div>
           ))}
       </div>
