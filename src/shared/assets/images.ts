@@ -52,6 +52,7 @@ import resumo from "../../assets/deliveries/filhos/resumo.png";
 import saibaMais from "../../assets/deliveries/filhos/saiba-mais.png";
 import secrets from "../../assets/deliveries/filhos/secrets.png";
 import fundo from "../../assets/fundo-new.png"
+import playersBank from "../../assets/deliveries/others/playersbank.png"
 
 export const Images = {
   logoItau,
@@ -107,5 +108,6 @@ export const Images = {
   resumo,
   saibaMais,
   secrets,
-  fundo
+  fundo,
+  playersBank
 };

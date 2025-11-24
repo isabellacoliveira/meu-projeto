@@ -13,7 +13,7 @@ export interface EntregasPorSquad {
   entregasPorSquad: Entregas[]
 }
 
-export interface DeviveryData {
+export interface DeviveryDataContent {
   title: string; 
   entregasPorSquad: Entregas[]; 
   realData: RealData[];

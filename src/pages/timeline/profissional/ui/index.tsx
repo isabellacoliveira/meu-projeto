@@ -24,6 +24,9 @@ export function ProfessionalTimeline() {
             <div className={styles.timelineContent}>
               <h3>{item.position}</h3>
               <p className={styles.company}>{item.company}</p>
+              <div className={styles.image}>
+                <img src={item.companyLogo} alt={item.logoDescription} />
+              </div>
 
               <ul>
                 {item.description.map((desc, i) => (

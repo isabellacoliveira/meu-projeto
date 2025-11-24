@@ -72,15 +72,15 @@
 
 .carouselImageBox {
   flex-shrink: 0;
-  width: 140px;
-  height: 140px;
+  width: 300px;
+  height: 200px;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 .carouselImage {
-  width: 100%;
+  width: 500px;
   height: 100%;
   object-fit: cover;
   border-radius: 14px;
@@ -101,25 +101,25 @@
   border: 3px solid var(--open);
   animation: fadeIn 0.3s ease-in;
   min-width: 320px;
-  max-width: 500px;
+  max-width: 900px;
   text-align: left;
   transition: transform 0.3s ease;
+  height: 300px;
 }
 
 .academicCard:hover {
-  transform: translateY(-6px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 .academicTitle {
-  font-size: 1.2rem;
+  font-size: 1.7rem;
   font-weight: 700;
   color: var(--open);
   margin-bottom: 10px;
 }
 
 .academicCompany {
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: var(--primary-02);
   line-height: 1.4;
   margin-bottom: 6px;
@@ -218,11 +218,9 @@
 @keyframes fadeIn {
   from {
     opacity: 0;
-    transform: translateY(5px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
   }
 }
 
@@ -271,7 +269,6 @@
 }
 
 .cardModern:hover {
-  transform: translateY(-8px);
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
 }
 

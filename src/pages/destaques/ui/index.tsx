@@ -1,36 +1,53 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import style from "./styles.module.css";
-import { destaquesData } from "../../../data/destaques";
 import { SQUAD_AUTO } from "../../../shared/const/squad.const";
+import { DeviveryDataContent } from "../interface/card-info-data.interface";
+import { ContentService } from "../../../shared/services/content-service/ContentService";
+import { ContentKey } from "../../../entities/ContentKey";
 
-export default function Destaques() {
+const contentService = new ContentService();
+
+export default function Deliveries() {
+  const [content, setContent] = useState<DeviveryDataContent | null>(null);
+
+  useEffect(() => {
+    const data = contentService.getContent<DeviveryDataContent>(
+      ContentKey.DELIVERIES_HIGHLIGHTS
+    );
+    if (data) {
+      setContent(data);
+    }
+  }, []);
+
   const [showEntregas, setShowEntregas] = useState(false);
   const [selectedSquad, setSelectedSquad] = useState(SQUAD_AUTO);
   const [current, setCurrent] = useState(0);
-
-  const realData = destaquesData.realData;
-  const totalSlides = realData.length;
+  const totalSlides = content?.realData.length;
 
   const nextSlide = () => {
-    setCurrent((prev) => (prev + 1) % totalSlides);
+    if (totalSlides) {
+      setCurrent((prev) => (prev + 1) % totalSlides);
+    }
   };
 
   const prevSlide = () => {
-    setCurrent((prev) => (prev - 1 + totalSlides) % totalSlides);
+    if (totalSlides) {
+      setCurrent((prev) => (prev - 1 + totalSlides) % totalSlides);
+    }
   };
 
-  const squadsDisponiveis = [
-    ...destaquesData.entregasPorSquad.map((s) => s.squad),
+  const squadsAvailable = [
+    ...(content?.entregasPorSquad?.map((s) => s.squad) || []),
   ];
 
-  const entregasFiltradas = destaquesData.entregasPorSquad.filter(
+  const entregasFiltradas = content?.entregasPorSquad.filter(
     (entrega) => entrega.squad === selectedSquad
   );
 
   return (
     <>
       <div>
-        <h2 className={style.squadTitle}>{destaquesData.title}</h2>
+        <h2 className={style.squadTitle}>{content?.title}</h2>
       </div>
 
       <div className={style.carouselWrapper}>
@@ -45,19 +62,19 @@ export default function Destaques() {
             className={style.carouselInner}
             style={{ transform: `translateX(-${current * 100}%)` }}
           >
-            {realData.map((jornada, index) => (
+            {content?.realData.map((jornada, index) => (
               <div className={style.carouselItem} key={index}>
                 <div className={style.academicCard}>
                   <div className={style.carouselImageBox}>
                     <img
-                      src={jornada.img ?? "https://via.placeholder.com/120"}
+                      src={jornada.img}
                       alt={jornada.title}
                       className={style.carouselImage}
                     />
                   </div>
 
                   <div>
-                    <h3 className={style.academicTitle}>{jornada.title}</h3>
+                    <h2 className={style.academicTitle}>{jornada.title}</h2>
 
                     {jornada.contributions.map((contrib, i) => (
                       <p className={style.academicCompany} key={i}>
@@ -85,7 +102,7 @@ export default function Destaques() {
         {showEntregas ? "Ocultar entregas" : "Ver todas as entregas"}
       </button>
 
-      {showEntregas && (
+      {content && showEntregas && (
         <div>
           <div className={style.filterContainer}>
             <label>Filtrar por Squad:</label>
@@ -94,7 +111,7 @@ export default function Destaques() {
               value={selectedSquad}
               onChange={(e) => setSelectedSquad(e.target.value)}
             >
-              {squadsDisponiveis.map((squad, index) => (
+              {squadsAvailable.map((squad, index) => (
                 <option key={index} value={squad}>
                   {squad}
                 </option>
@@ -103,7 +120,7 @@ export default function Destaques() {
           </div>
 
           <div className={style.container}>
-            {entregasFiltradas.map((entrega, index) => (
+            {entregasFiltradas?.map((entrega, index) => (
               <div key={index}>
                 <h2 className={style.squadTitle}>{entrega.squad}</h2>
 

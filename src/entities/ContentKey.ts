@@ -11,5 +11,6 @@ export enum ContentKey {
   AWS_CERTIFICATIONS_2026 = 'aws_certifications_2026',
   LONG_TERM_STEPS = 'long_term_steps',
   ADDITION_DELIVERIES = 'addition_deliveries',
-  OTHER_CONTENTS = 'other_contents'
+  OTHER_CONTENTS = 'other_contents',
+  DELIVERIES_HIGHLIGHTS = 'deliveries_highlights'
 }

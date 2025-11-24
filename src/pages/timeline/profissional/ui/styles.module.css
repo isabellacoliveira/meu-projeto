@@ -8,6 +8,14 @@
   width: 100%;
 }
 
+.image{
+  width: 80px;
+  height: 80px;
+  display: flex;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
 .content {
   width: 100%;
   margin: 0 20px 0 20px;
