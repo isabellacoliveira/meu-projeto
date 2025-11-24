@@ -8,6 +8,7 @@ const contentService = new ContentService();
 
 function MainBanner() {
   const [content, setContent] = useState<MainBannerContent | null>(null);
+  const [nivelCargo, setNivelCargo] = useState("PL");
 
   useEffect(() => {
     const data = contentService.getContent<MainBannerContent>(
@@ -18,6 +19,15 @@ function MainBanner() {
     }
   }, []);
 
+  const handleCargoChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
+    const selected = e.target.value;
+    setNivelCargo(selected);
+
+    if (selected === "JR") {
+      window.location.href = "https://minhas-entregas-itau.vercel.app/";
+    }
+  };
+
   return (
     <>
       <div className={styles.fundo}>
@@ -27,8 +37,18 @@ function MainBanner() {
           <p className={styles["typing-text"]}>{content?.name}</p>
 
           <div className={styles.banners}>
-            <p className={styles.cargo}>{content?.position}</p>
+            {/* <p className={styles.cargo}>{content?.position}</p> */}
 
+            <div className={styles.cargo}>
+              <select
+                value={nivelCargo}
+                onChange={handleCargoChange}
+                className={styles.selectCargo}
+              >
+                <option value="JR">ANL DE ENGENHARIA DE TI JR</option>
+                <option value="PL">ANL DE ENGENHARIA DE TI PL</option>
+              </select>
+            </div>
             <p className={styles.cargo}>
               {content?.comunity} - {content?.squad}
             </p>
@@ -48,7 +68,7 @@ function MainBanner() {
             ))}
           </div>
         </div>
-      </div>     
+      </div>
     </>
   );
 }

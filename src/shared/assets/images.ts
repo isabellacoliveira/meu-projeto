@@ -17,6 +17,10 @@ import javaLogo from '../../assets/spring.png';
 import dotnetLogo from '../../assets/dotnet.png';
 import fatecLogo from '../../assets/fatec.jpg';
 import fiapLogo from '../../assets/fiap.jpeg';
+import tdcLogo from '../../assets/logo-tdc.png';
+import baixadaLogo from '../../assets/baixadanerd.png';
+import escolaLogo from '../../assets/edn.jpeg';
+import rogaLogo from '../../assets/roga.jpeg';
 
 export const Images = {
   logoItau,
@@ -37,5 +41,9 @@ export const Images = {
   javaLogo,
   dotnetLogo,
   fatecLogo, 
-  fiapLogo
+  fiapLogo,
+  tdcLogo,
+  baixadaLogo,
+  escolaLogo,
+  rogaLogo
 };

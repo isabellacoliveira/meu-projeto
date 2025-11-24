@@ -313,28 +313,22 @@ export const content = {
       title:
         "Palestrante - Angular: O que são operadores RXJS? As diferenças entre Promises e Observables",
       description:
-        "Ministra uma palestra para a comunidade interna DX Zone, cujo intuito é compartilhar conhecimento sobre operadores RXJS e as diferenças entre Promises e Observables.\nPalestra realizada para mais de 300 pessoas.",
-      image: "palestras_2025_itau.jpeg",
+        "Ministrou uma palestra para a comunidade interna DX Zone, cujo intuito é compartilhar conhecimento sobre operadores RXJS e as diferenças entre Promises e Observables.\nPalestra realizada para mais de 300 pessoas.",
+      image: Images.logoItau,
     },
     {
       title:
-        "[IGLU DA COMUNIDADE PRIVATE] Palestrante - Angular: O que são os operadores RXJS? As diferenças entre Promises e Observables",
+        "[GUILDA DA COMUNIDADE PRIVATE] Palestrante - Angular: O que são os operadores RXJS? As diferenças entre Promises e Observables",
       description:
-        "Ministra uma palestra para a comunidade privada, com o intuito de compartilhar conhecimento sobre operadores RXJS e as diferenças entre Promises e Observables.\nPalestra realizada para mais de 100 pessoas.",
-      image: "palestras_2025_itau.jpeg",
-    },
-    {
-      title: "Mentorias de Frontend (Angular)",
-      description:
-        "Atua como mentor na Trilha de futuros mentores e também na Trilha de Frontend Angular.\nGrupo de Mentoria",
-      image: "palestras_2025_itau.jpeg",
+        "Ministrou uma palestra para a comunidade privada, com o intuito de compartilhar conhecimento sobre operadores RXJS e as diferenças entre Promises e Observables.\nPalestra realizada para mais de 100 pessoas.",
+      image: Images.logoItau,
     },
     {
       title:
         "[DX Zone] Papo de Engenharia: Microfrontends: Modularização no Frontend",
       description:
-        "Ministra uma palestra para a comunidade interna DX Zone, com o intuito de compartilhar conhecimento sobre Microfrontends e como a modularização no Frontend pode ajudar na escalabilidade de aplicações.\nPalestra realizada para mais de 289 pessoas.",
-      image: "palestras_2025_itau.jpeg",
+        "Ministrou uma palestra para a comunidade interna DX Zone, com o intuito de compartilhar conhecimento sobre Microfrontends e como a modularização no Frontend pode ajudar na escalabilidade de aplicações.\nPalestra realizada para mais de 289 pessoas.",
+      image: Images.logoItau,
     },
   ],
   talks_2025_market: [
@@ -343,19 +337,25 @@ export const content = {
         "Palestrante - Esquenta TDC: Do Código aos Cosmos, construindo arquiteturas escaláveis com Java (Clean Architecture)",
       description:
         "Palestra no Esquenta TDC em parceria com GDG Santos sobre arquiteturas escaláveis com Java e Clean Architecture, com exemplos práticos e estratégias de implementação.",
-      image: "palestras_2025_mercado.jpeg",
+      image: Images.tdcLogo,
     },
     {
       title: "Mentora de AWS (Cloud Practitioner) - Escola da Nuvem",
       description:
         "Mentoria realizada pela Escola da Nuvem entre os dias 18/03 a 27/03 de 2023, preparando alunos para a certificação AWS Cloud Practitioner (CLF-C02).",
-      image: "palestras_2025_mercado.jpeg",
+      image: Images.escolaLogo,
     },
     {
       title: "Entrevista sobre dicas de carreira Tech",
       description:
         "Entrevista concedida ao BugDroid da RodaDix sobre dicas de carreira na área de tecnologia. Entrevista disponível no YouTube.",
-      image: "palestras_2025_mercado.jpeg",
+      image: Images.rogaLogo
+    },
+    {
+      title: "SOLID - Os princípios do SOLID",
+      description:
+        "Entrevista concedida ao BugDroid da RodaDix sobre dicas de carreira na área de tecnologia. Entrevista disponível no YouTube.",
+      image: Images.baixadaLogo
     },
   ],
   short_term_steps: {
@@ -482,9 +482,8 @@ export const content = {
     footer: "Desenvolvido por Isabella",
     buttons: [
       { title: "Entregas 2025", routeToNavigate: "entregas-2025" },
-      // { title: "Destaques 2025", routeToNavigate: "skills" },
-      { title: "Palestras/Apresentações", routeToNavigate: "skills" },
-      { title: "Mentorias", routeToNavigate: "skills" },
+      { title: "Palestras/Apresentações", routeToNavigate: "palestras-apresentacoes" },
+      { title: "Mentorias", routeToNavigate: "mentorias" },
       { title: "Linha do Tempo", routeToNavigate: "timeline" },
       { title: "Além das entregas", routeToNavigate: "alem-das-entregas" },
     ],

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import style from "./styles.module.css";
-import { destaquesData } from "../../data/destaques";
+import { destaquesData } from "../../../data/destaques";
 
 export default function Destaques() {
   const [showEntregas, setShowEntregas] = useState(false);
