@@ -483,7 +483,6 @@ export const content = {
     buttons: [
       { title: "Entregas 2025", routeToNavigate: "entregas-2025" },
       { title: "Palestras/Apresentações", routeToNavigate: "palestras-apresentacoes" },
-      { title: "Mentorias", routeToNavigate: "mentorias" },
       { title: "Linha do Tempo", routeToNavigate: "timeline" },
       { title: "Além das entregas", routeToNavigate: "alem-das-entregas" },
     ],
