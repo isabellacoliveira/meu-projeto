@@ -37,18 +37,20 @@ function MainBanner() {
           <p className={styles["typing-text"]}>{content?.name}</p>
 
           <div className={styles.banners}>
-            {/* <p className={styles.cargo}>{content?.position}</p> */}
 
-            <div className={styles.cargo}>
-              <select
-                value={nivelCargo}
-                onChange={handleCargoChange}
-                className={styles.selectCargo}
-              >
-                <option value="JR">ANL DE ENGENHARIA DE TI JR</option>
-                <option value="PL">ANL DE ENGENHARIA DE TI PL</option>
-              </select>
-            </div>
+            <p className={styles.cargo}>
+              <div>
+                <select
+                  value={nivelCargo}
+                  onChange={handleCargoChange}
+                  className={styles.selectCargo}
+                >
+                  <option value="JR">ANL DE ENGENHARIA DE TI JR</option>
+                  <option value="PL">ANL DE ENGENHARIA DE TI PL</option>
+                </select>
+              </div>
+            </p>
+
             <p className={styles.cargo}>
               {content?.comunity} - {content?.squad}
             </p>
