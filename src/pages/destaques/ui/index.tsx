@@ -1,10 +1,11 @@
 import { useState } from "react";
 import style from "./styles.module.css";
 import { destaquesData } from "../../../data/destaques";
+import { SQUAD_AUTO } from "../../../shared/const/squad.const";
 
 export default function Destaques() {
   const [showEntregas, setShowEntregas] = useState(false);
-  const [selectedSquad, setSelectedSquad] = useState("Todos");
+  const [selectedSquad, setSelectedSquad] = useState(SQUAD_AUTO);
   const [current, setCurrent] = useState(0);
 
   const realData = destaquesData.realData;
@@ -19,16 +20,12 @@ export default function Destaques() {
   };
 
   const squadsDisponiveis = [
-    "Todos",
     ...destaquesData.entregasPorSquad.map((s) => s.squad),
   ];
 
-  const entregasFiltradas =
-    selectedSquad === "Todos"
-      ? destaquesData.entregasPorSquad
-      : destaquesData.entregasPorSquad.filter(
-          (entrega) => entrega.squad === selectedSquad
-        );
+  const entregasFiltradas = destaquesData.entregasPorSquad.filter(
+    (entrega) => entrega.squad === selectedSquad
+  );
 
   return (
     <>
@@ -112,14 +109,20 @@ export default function Destaques() {
 
                 <div className={style.grid}>
                   {entrega.entregas.map((card, idx) => (
-                    <div className={style.card} key={idx}>
-                      <img
-                        className={style.icon}
-                        src={card.imgSrc}
-                        alt={card.title}
-                      />
-                      <h4 className={style.title}>{card.title}</h4>
-                      <p className={style.description}>{card.description}</p>
+                    <div className={style.cardModern} key={idx}>
+                      <div className={style.cardImageWrapper}>
+                        <img
+                          className={style.cardImage}
+                          src={card.imgSrc}
+                          alt={card.title}
+                        />
+                      </div>
+                      <div className={style.cardContent}>
+                        <h4 className={style.cardTitle}>{card.title}</h4>
+                        <p className={style.cardDescription}>
+                          {card.description}
+                        </p>
+                      </div>
                     </div>
                   ))}
                 </div>
