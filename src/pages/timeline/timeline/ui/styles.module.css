@@ -26,9 +26,9 @@
 }
 
 .active {
-  background-color: #ff6200;
+  background-color: var(--soft-orange);
   color: white;
-  border-color: #ff6200;
+  border-color: var(--soft-orange);
 }
 
 .timelineArea {

@@ -24,15 +24,15 @@
   left: 0;
   right: 0;
   height: 5px;
-  background-color: #ec7000;
+  background-color: var(--open);
   z-index: 0;
 }
 
 .timeline-item {
   position: relative;
   flex: 1; 
-  background: #fff;
-  border: 2px solid #ec7000;
+  background: var(--absolute-light);
+  border: 2px solid var(--open);
   border-radius: 12px;
   padding: 1.5rem;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
@@ -56,7 +56,7 @@
   top: -18px;
   left: 50%;
   transform: translateX(-50%);
-  background-color: #ec7000;
+  background-color: var(--open);
   color: white;
   padding: 0.4rem 1rem;
   border-radius: 20px;
@@ -72,7 +72,7 @@
 }
 
 .timeline-content h3 {
-  color: #ec7000;
+  color: var(--open);
   font-size: 1.1rem;
   margin-top: 1rem;
   margin-bottom: 0.5rem;
@@ -80,7 +80,7 @@
 }
 
 .timeline-content .comunity {
-  color: #444;
+  color: var(--primary-02);
   font-size: 0.9rem;
   margin-bottom: 1rem;
   font-weight: 500;
@@ -93,14 +93,14 @@
 }
 
 .timeline-content li {
-  color: #333;
+  color: var(--primary-01);
   font-size: 0.9rem;
   margin-bottom: 0.4rem;
   line-height: 1.4;
 }
 
 h2 {
-  color: #1b1b1b;
+  color: var(--neutral-00);
   font-size: 1.6rem;
   font-weight: 600;
   margin-bottom: 2rem;

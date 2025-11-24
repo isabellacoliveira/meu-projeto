@@ -1,6 +1,6 @@
 .botoes {
-  background-color: #ffffff !important;
-  color: #000000 !important;
+  background-color: var(--absolute-light)fff !important;
+  color: var(--absolute-dark) !important;
   margin: 3px 3px 3px 3px;
   border-radius: 10px;
   font-size: 14px;

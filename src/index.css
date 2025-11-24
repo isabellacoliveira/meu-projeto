@@ -12,4 +12,5 @@ code {
     monospace;
 }
 
+@import "./shared/styles/colors.css"
 

@@ -21,14 +21,14 @@
 
 .intro-text {
   font-size: 18px;
-  color: #333;
+  color: var(--primary-0);
   margin-bottom: 20px;
   font-family: 'Courier New', Courier, monospace;
 }
 
 .explore-button {
-  background-color: #ff6200;
-  color: white;
+  background-color: var( --soft-orange);
+  color: var(--absolute-light);
   border: none;
   width: 300px;
   padding: 12px 20px;

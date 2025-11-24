@@ -79,7 +79,7 @@
   justify-content: center;
   align-items: center;
   height: 100vh;
-  color: #fff;
+  color: var(--absolute-light);
   font-family: "Courier New", Courier, monospace;
 }
 
@@ -118,7 +118,7 @@
 }
 
 .cargo {
-  background-color: #fff;
+  background-color: var(--absolute-light);
   border: 2px solid rgb(56, 55, 55); 
   border-radius: 8px;
   text-align: center;
@@ -141,12 +141,12 @@
 }
 
 .promo {
-  background-color: #ff6200;
+  background-color: var(--soft-orange);
   padding: 10px 10px 10px 10px;
   width: 100%;
   margin-top: 20px;
   border-radius: 10px;
-  color: #fff;
+  color: var(--absolute-light);
 }
 
 .promo:hover {
@@ -223,10 +223,6 @@
   margin-bottom: 20px;
 }
 
-.action-selected {
-  background-color: #000d3c !important;
-}
-
 @media (max-width: 500px) {
   .fundo {
     display: flex;
@@ -239,7 +235,7 @@
     width: 220px;
     height: 220px;
     margin: 30px 10px 10px 10px;
-    border: 4px solid #ff6600;
+    border: 4px solid var(--neutral-02);
   }
 
   .typing-text {

@@ -1,29 +1,29 @@
 .goals-container {
   padding: 3rem 2rem;
   font-family: "Segoe UI", sans-serif;
-  background-color: #fff;
-  color: #333;
+  background-color: var(--absolute-light);
+  color: var(--primary-01);
   text-align: center;
 }
 
 .goals-title {
   font-size: 2rem;
   font-weight: bold;
-  color: #f57c00;
+  color: var(--soft-orange);
   margin-bottom: 2rem;
   position: relative;
 }
 
 .goals-title::after {
   content: "_";
-  color: #333;
+  color: var(--primary-01);
   font-weight: normal;
   margin-left: 4px;
 }
 
 .goals-highlight {
-  background: linear-gradient(135deg, #f7f7f7 60%, #e5e5e5 100%);
-  border: 1px solid #ff6600;
+  background: linear-gradient(135deg, var(--goal-01) 60%, var(--goal-02) 100%);
+  border: 1px solid var(--neutral-02);
   border-radius: 16px;
   padding: 1.5rem 2rem;
   margin: 0 auto 2rem auto;
@@ -38,7 +38,7 @@
 }
 
 .highlight-title {
-  color: #ff6600;
+  color: var(--neutral-02);
   font-size: 1.4rem;
   font-weight: 700;
   margin-bottom: 1rem;
@@ -51,8 +51,8 @@
 
 .goals-highlight li {
   padding: 0.6rem 0;
-  border-bottom: 1px solid #ddd;
-  color: #444;
+  border-bottom: 1px solid var(--absolute-light);
+  color: var(--primary-02);
   font-size: 1rem;
 }
 
@@ -61,8 +61,8 @@
 }
 
 .central-message {
-  background: linear-gradient(to right, #3a3a3a 70%, #5a5a5a 100%);
-  border: 2px solid #ff6600;
+  background: linear-gradient(to right, var(--goal-03) 70%, var(--goal-04) 100%);
+  border: 2px solid var(--neutral-02);
   border-radius: 32px;
   padding: 2rem 3rem;
   display: flex;
@@ -77,16 +77,16 @@
   width: 200px;
   max-width: 300px;
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
-  color: #fff;
+  color: var(--absolute-light);
   position: relative;
 }
 
 .central-message .white {
-  color: #ffffff;
+  color: var(--absolute-light)fff;
 }
 
 .central-message .orange {
-  color: #ff6600;
+  color: var(--neutral-02);
 }
 
 .goals-list {
@@ -97,8 +97,8 @@
 }
 
 .goal-item {
-  background-color: #f9f9f9;
-  border-left: 6px solid #f57c00;
+  background-color: var(--neutral-01);
+  border-left: 6px solid var(--open);
   padding: 1rem;
   border-radius: 8px;
   max-width: 300px;
@@ -108,7 +108,7 @@
 
 .goal-item h3 {
   font-size: 1.2rem;
-  color: #f57c00;
+  color: var(--open);
   margin-bottom: 0.5rem;
 }
 
@@ -121,13 +121,13 @@
 .goal-item li {
   margin-bottom: 0.4rem;
   font-size: 0.95rem;
-  color: #555;
+  color: var(--primary-02);
 }
 
 .timeline-comunity {
   margin-top: 0.8rem;
   font-style: italic;
-  color: #666;
+  color: var(--primary-02);
 }
 
 .objectives {

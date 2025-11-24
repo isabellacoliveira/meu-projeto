@@ -1,0 +1,18 @@
+:root {
+  --open: #ec7000;
+  --soft-orange: #ff6200;
+  --absolute-light: #fff;
+  --absolute-dark: #000000;
+  --primary-01: #333;
+  --primary-02: #444;
+  --neutral-00: #1b1b1b;
+  --neutral-01: #f9f9f9;
+  --neutral-02: #ff6600;
+  --goal-01: #f7f7f7;
+  --goal-02: #e5e5e5;
+  --goal-03: #3a3a3a;
+  --goal-04: #5a5a5a;
+  --goal-05: #2d2d2d; 
+  --goal-06: #bfbfbf; 
+  --goal-07: #2d2d2d; 
+}

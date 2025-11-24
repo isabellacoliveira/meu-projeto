@@ -1,7 +1,7 @@
 .squadTitle {
   font-size: 1.9rem;
   font-weight: 700;
-  color: #2d2d2d;
+  color: var(--goal-05);
   margin: 20px 0;
   text-align: center;
 }
@@ -42,8 +42,8 @@
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  border: 2px solid #2d2d2d;
-  background-color: #fff;
+  border: 2px solid var(--goal-05);
+  background-color: var(--absolute-light);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -56,17 +56,17 @@
 .carouselBtn svg {
   width: 20px;
   height: 20px;
-  fill: #ff7a00;
+  fill: var(--open);
   transition: transform 0.3s ease;
 }
 
 .carouselBtn:hover {
-  background-color: #fff4e6;
+  background-color: var(--absolute-light)4e6;
   transform: scale(1.08);
 }
 
 .carouselBtn:active {
-  background-color: #ffe0c2;
+  background-color: var(--absolute-light);
   transform: scale(0.95);
 }
 
@@ -94,11 +94,11 @@
   align-items: center;
   justify-content: flex-start;
   gap: 20px;
-  background: #fff;
+  background: var(--absolute-light);
   border-radius: 16px;
   padding: 20px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-  border: 3px solid #ff7a00;
+  border: 3px solid var(--open);
   animation: fadeIn 0.3s ease-in;
   min-width: 320px;
   max-width: 500px;
@@ -114,13 +114,13 @@
 .academicTitle {
   font-size: 1.2rem;
   font-weight: 700;
-  color: #ff7a00;
+  color: var(--open);
   margin-bottom: 10px;
 }
 
 .academicCompany {
   font-size: 0.95rem;
-  color: #444;
+  color: var(--primary-02);
   line-height: 1.4;
   margin-bottom: 6px;
 }
@@ -128,7 +128,7 @@
 .showButton {
   margin: 25px auto;
   display: block;
-  background: #ff7a00;
+  background: var(--open);
   border: none;
   padding: 14px 26px;
   font-size: 1.2rem;
@@ -141,7 +141,7 @@
 }
 
 .showButton:hover {
-  background: #e06a00;
+  background: var(--open);
   transform: scale(1.03);
 }
 
@@ -153,15 +153,15 @@
   font-size: 1.1rem;
   gap: 5px;
   font-weight: 600;
-  color: #2d2d2d;
+  color: var(--goal-07);
 }
 
 .select {
   padding: 10px;
   border-radius: 10px;
-  border: 1px solid #bfbfbf;
+  border: 1px solid var(--goal-06);
   font-size: 1rem;
-  background: #fff;
+  background: var(--absolute-light);
 }
 
 .container {
@@ -177,7 +177,7 @@
 }
 
 .card {
-  background: #fff;
+  background: var(--absolute-light);
   border-radius: 20px;
   padding: 20px;
   text-align: center;
@@ -185,7 +185,7 @@
   transition: 0.3s;
   position: relative;
   overflow: hidden;
-  border: 5px solid #e5e5e5; 
+  border: 5px solid var(--absolute-light); 
 }
 
 .card:hover {
@@ -205,13 +205,13 @@
 .title {
   font-size: 1.2rem;
   font-weight: 700;
-  color: #2d2d2d;
+  color: var(--goal-07);
   margin-bottom: 6px;
 }
 
 .description {
   font-size: 0.95rem;
-  color: #4b4b4b;
+  color: var(--primary-02);
   line-height: 1.35rem;
 }
 
