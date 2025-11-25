@@ -1,5 +1,5 @@
 import { Route, BrowserRouter as Router, Routes, useLocation } from "react-router-dom";
-import Deliveries from "../../pages/destaques/ui";
+import Deliveries from "../../pages/deliveries/ui";
 import { Timeline } from "../../pages/timeline/timeline/ui";
 import { AdditionToDeliveries } from "../../pages/addition-to-deliveries/ui";
 import Footer from "../../widgets/rodape/ui";

@@ -423,73 +423,105 @@ export const content = {
     },
     data: [
       {
-        date: "2025-01",
-        project: "Nossos Objetivos",
-        description: [
-          "Aprendizagem contínua com suporte estruturado",
-          "Aumentar número de certificações AWS",
-          "Elevar percentual de certificações API Owner",
-        ],
-      },
-      {
-        date: "2025-02",
+        date: "Desde maio 2025",
         certification: "Grupos de Estudo AWS",
         description: [
-          "Encontros semanais via Microsoft Teams",
-          "Dois encontros focados em simulados",
-          "Aberto a todos os colaboradores",
-          "Rotatividade conforme disponibilidade",
+          "Organizei grupos de estudo via Microsoft Teams para que as pessoas praticassem os simulados da AWS para realizar o exame.", 
+          "- Objetivo: Incentivar o estudo e preparação para as certificações AWS através de encontros regulares e prática de simulados semanalmente via Teams.",
+          "- Frequência: Realizamos dois encontros semanais focados na prática de simulados.",
         ],
-        comunity: "Grupo 'AWS - Estudos'",
+        images: [
+          Images.awsLogo,
+          Images.awsLogo,
+          Images.awsLogo,
+          Images.awsLogo,
+        ],
+        peopleHelped: [
+          {
+            certificate: "AWS Cloud Pratictioner",
+            participants: "187 participantes",
+            percentage: "2,14%",
+            textExtra: "pessoas certificadas",
+          },
+          {
+            certificate: "AWS Developer Associate",
+            participants: "30 participantes",
+            percentage: "3,33%",
+            textExtra: "pessoas certificadas",
+          },
+          {
+            certificate: "AWS Solutions Architect",
+            participants: "37 participantes",
+            percentage: "5,41%",
+            textExtra: "pessoas certificadas",
+          },
+          {
+            certificate: "AWS IA Pratictioner",
+            participants: "29 participantes",
+            percentage: "3,45%",
+            textExtra: "pessoas certificadas",
+          },
+        ],
+        feedbacks: [
+          {
+            people: "Kauê Massucci",
+            date: "09/04",
+            message:
+              "Prazer em conhecer vocês, parabéns pela iniciativa! Depois me expliquem como vocês estão pensando em fazer essa agenda e contem comigo para ajudar vocês nesse desafio 🚀",
+          },
+          {
+            people: "Kaike Carmona Rodrigues",
+            date: "06/08",
+            message:
+              "Passei na Cloud Practitioner uhuulll! Fico à disposição pra quem quiser tirar alguma dúvida de como foi a prova e tal.",
+          },
+          {
+            people: "Lucas Lima Dos Santos",
+            date: "09/06",
+            message:
+              "Passei no exame! Gostaria de agradecer à Dayna e todo mundo que participou da prática de simulados junto cmg 💜",
+          },
+          {
+            people: "Scarlet Victoria Rose",
+            date: "14/09",
+            message: "Oi gente, passei na Solutions Architect 👍✨",
+          },
+          {
+            people: "Victor Augusto Vaz Amaral",
+            date: "13/09",
+            message:
+              "Hoje tivemos o primeiro Ituber da Amanda que conseguiu a certificação AWS Practitioner! Já nos deu dicas nos simulados e certamente serviram bastante para sua prova. Não pare!!! 👏👏",
+          },
+          {
+            people: "Nathalie Dias Castro",
+            date: "23/05",
+            message:
+              "Mais uma Ituber certificada!! Fiz mais de 10 simulados diferentes e os mesmos mais de 1x. Ainda me surpreendi com algumas perguntas! Mas deu tudo certo! Confiem!!! Doida pra começar outro já, quero o de IA agora.",
+          },
+        ],
       },
       {
         date: "2025-03",
-        certification: "Feedback dos Youtubers",
+        certification: "Grupo de Estudos de Frontend - Owner/Mentora",
         description: [
-          "AWS Cloud Practitioner: 243+ certificados",
-          "AWS Solutions Architect: 31+ certificados",
-          "AWS Developer: 3+ certificados",
-          "AWS SysOps Administrator: 2+ certificados",
-          "Nota: Não distribuímos vouchers",
+          "- Mentoria de frontend e Angular para os analistas internos do Itaú (itubers, terceiros, estagiários, etc).",
+          "- Encontros remotos via Teams para passagem de conteúdo e troca de conhecimento.",
         ],
-      },
-      {
-        date: "2025-04",
-        certification: "Certificações AWS - Ouniers",
-        description: [
-          "Cloud Practitioner: quarta-feira 14h",
-          "Developer Associate: segunda-feira 14h",
-          "Solutions Architect: terça-feira 14h",
-          "IS Practitioner: sexta-feira 17h30",
-        ],
+        comunity: "116 participantes",
       },
       {
         date: "2025-05",
-        project: "Grupo de Estudos Frontend",
+        certification: "Organização de Grupo de PDI",
         description: [
-          "Mentoria com foco em Angular",
-          "Aulas sobre componentes, ciclo de vida, RxJS, Promises",
-          "Vídeos e documentos disponíveis",
-          "Grupo com 116 participantes",
+          "- Encontros mensais via Microsoft Teams para incentivar os analistas a compartilharem seus PDIs, servindo de auxílio para outras pessoas construírem os seus próprios",
         ],
-      },
-      {
-        date: "2025-06",
-        project: "Grupo de PDI",
-        description: [
-          "Encontros mensais via Teams",
-          "Compartilhamento de PDIs",
-          "Grupo de Mentoria com 98 participantes",
-        ],
+        comunity: "98 participantes",
       },
       {
         date: "2025-07",
-        project: "Ajuda Individual PDI",
+        certification: "Ajuda Individual PDI",
         description: [
-          "Mentorias individuais via Teams",
-          "71.4% analistas ajudados",
-          "Mentorias técnicas e de carreira",
-          "Status: concluído e em andamento",
+          "- Ajudei analistas individualmente com a construção de seus PDIs",
         ],
       },
     ],

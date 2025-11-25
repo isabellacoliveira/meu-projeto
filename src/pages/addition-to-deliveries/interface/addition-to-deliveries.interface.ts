@@ -1,9 +1,11 @@
 export interface AdditionToDeliveriesItem {
   date: string;
-  project?: string;
-  position?: string;
   certification?: string;
+  project?: string;
   description: string[];
+  images?: string[];
+  peopleHelped?: PeopleHelped[];
+  feedbacks?: Feedbacks[];
   comunity?: string;
 }
 
@@ -15,7 +17,20 @@ export interface CentralMessage {
 }
 
 export interface AdditionDeliveriesContent {
-  title: string; 
-  centralMessage: CentralMessage; 
+  title: string;
+  centralMessage: CentralMessage;
   data: AdditionToDeliveriesItem[];
+}
+
+interface PeopleHelped {
+  certificate: string;
+  participants: string;
+  percentage: string;
+  textExtra: string;
+}
+
+interface Feedbacks {
+  people: string;
+  date: string;
+  message: string;
 }
