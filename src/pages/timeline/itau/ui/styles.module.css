@@ -129,8 +129,10 @@
 
 @media (max-width: 800px) {
   .timeline {
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 1rem 0;
   }
 
   .timeline::before {
@@ -138,7 +140,34 @@
   }
 
   .timelineItem {
-    width: 45%;
-    min-width: 200px;
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .timelineMarker {
+    top: -10px;
+    left: 20px;
+    transform: none;
   }
 }
+
+@media (max-width: 480px) {
+  .timelineItem {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .timelineContent h3 {
+    font-size: 1rem;
+  }
+
+  .timelineContent li {
+    font-size: 0.85rem;
+  }
+
+  .timelineMarker {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.8rem;
+  }
+}
+

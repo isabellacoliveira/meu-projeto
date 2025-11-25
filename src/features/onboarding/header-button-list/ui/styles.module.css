@@ -1,10 +1,14 @@
 .botoes {
-  background-color: var(--absolute-light) fff !important;
+  background-color: var(--absolute-light) !important;
   color: var(--absolute-dark) !important;
-  margin: 3px 3px 3px 3px;
+  margin: 3px;
   border-radius: 10px;
   font-size: 14px;
   border: 2px solid rgb(56, 55, 55);
+  padding: 8px 16px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  text-align: center;
+  white-space: nowrap;
 }
 
 .loguinho {
@@ -27,3 +31,56 @@
     padding-left: 20px !important;
   }
 }
+
+.botoes:hover {
+  transform: translateY(-3px);
+  background-color: var(--neutral-01);
+}
+
+@media (max-width: 1024px) {
+  .botoes {
+    font-size: 13px;
+    padding: 6px 12px;
+    margin: 4px;
+  }
+
+  .loguinho {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .botoes {
+    font-size: 12px;
+    padding: 6px 10px;
+    margin: 4px auto;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-link {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  .loguinho {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (max-width: 500px) {
+  .botoes {
+    font-size: 11px;
+    padding: 6px 8px;
+    width: 100%;
+    margin: 4px auto;
+  }
+
+  .nav-link {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+}
+

@@ -1,26 +1,37 @@
-.content {
+.container {
   width: 100%;
   padding: 2rem;
   background: var(--absolute-light);
 }
 
-h2 {
-  color: var(--neutral-00);
-  font-size: 1.8rem;
-  font-weight: 700;
+.filters {
+  display: flex;
+  gap: 1rem;
   margin-bottom: 2rem;
-  text-align: left;
-  position: relative;
+  justify-content: center;
 }
 
-h2::after {
-  content: "";
-  display: block;
-  width: 60px;
-  height: 4px;
+.filterButton {
+  padding: 0.6rem 1.4rem;
+  border: 2px solid var(--open);
+  background: var(--absolute-light);
+  color: var(--open);
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filterButton:hover {
   background: var(--open);
-  margin-top: 0.5rem;
-  border-radius: 2px;
+  color: var(--absolute-light);
+  transform: translateY(-2px);
+}
+
+.active {
+  background: var(--open);
+  color: var(--absolute-light);
+  box-shadow: 0 4px 10px rgba(236, 112, 0, 0.4);
 }
 
 .timeline {
@@ -106,40 +117,3 @@ h2::after {
     max-width: 420px;
   }
 }
-
-.container {
-  width: 100%;
-  padding: 2rem;
-  background: var(--absolute-light);
-}
-
-.filters {
-  display: flex;
-  gap: 1rem;
-  margin-bottom: 2rem;
-  justify-content: center;
-}
-
-.filterButton {
-  padding: 0.6rem 1.4rem;
-  border: 2px solid var(--open);
-  background: var(--absolute-light);
-  color: var(--open);
-  font-weight: 600;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: all 0.25s ease;
-}
-
-.filterButton:hover {
-  background: var(--open);
-  color: var(--absolute-light);
-  transform: translateY(-2px);
-}
-
-.active {
-  background: var(--open);
-  color: var(--absolute-light);
-  box-shadow: 0 4px 10px rgba(236, 112, 0, 0.4);
-}
-

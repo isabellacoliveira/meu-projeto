@@ -10,14 +10,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 14px;
+  gap: 40px;
   margin: 40px 0;
+  flex-direction: row;
 }
 
 .carousel {
-  overflow: hidden;
+  overflow-x: hidden;
   width: 100%;
-  max-width: 900px;
+  max-width: 100%;
 }
 
 .carouselInner {
@@ -29,13 +30,16 @@
   min-width: 100%;
   display: flex;
   justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+  overflow-x: auto;
 }
 
 .carouselButtons {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 10px;
+  margin: 0 20px;
 }
 
 .carouselBtn {
@@ -61,7 +65,7 @@
 }
 
 .carouselBtn:hover {
-  background-color: var(--absolute-light)4e6;
+  background-color: var(--absolute-light) 4e6;
   transform: scale(1.08);
 }
 
@@ -80,19 +84,19 @@
 }
 
 .carouselImage {
-  width: 500px;
-  height: 100%;
+  max-width: 100%;
+  height: auto;
   object-fit: cover;
   border-radius: 14px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-
 .academicCard {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: center;
   gap: 20px;
   background: var(--absolute-light);
   border-radius: 16px;
@@ -100,11 +104,11 @@
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
   border: 3px solid var(--open);
   animation: fadeIn 0.3s ease-in;
-  min-width: 320px;
+  width: 100%;
   max-width: 900px;
   text-align: left;
   transition: transform 0.3s ease;
-  height: 300px;
+  height: auto;
 }
 
 .academicCard:hover {
@@ -137,7 +141,7 @@
   border-radius: 12px;
   cursor: pointer;
   transition: 0.3s;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
 .showButton:hover {
@@ -176,43 +180,55 @@
   padding: 20px;
 }
 
-.card {
-  background: var(--absolute-light);
+.cardModern {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(145deg, #ffffff, #f0f0f0);
   border-radius: 20px;
-  padding: 20px;
-  text-align: center;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-  transition: 0.3s;
-  position: relative;
   overflow: hidden;
-  border: 5px solid var(--absolute-light); 
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid var(--goal-05);
 }
 
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 7px 20px rgba(0,0,0,0.18);
+.cardModern:hover {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
 }
 
-.icon {
-  width: 180px;
-  height: 140px;
+.cardImageWrapper {
+  width: 100%;
+  height: auto;
+  max-height: 200px;
+  overflow: hidden;
+}
+
+.cardImage {
+  width: 100%;
+  height: auto;
   object-fit: cover;
-  border-radius: 14px;
-  margin-bottom: 15px;
-  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
 }
 
-.title {
-  font-size: 1.2rem;
+.cardModern:hover .cardImage {
+  transform: scale(1.05);
+}
+
+.cardContent {
+  padding: 18px;
+  text-align: center;
+  width: 100%;
+}
+
+.cardTitle {
+  font-size: 1.3rem;
   font-weight: 700;
   color: var(--goal-07);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
-.description {
-  font-size: 0.95rem;
+.cardDescription {
+  font-size: 1rem;
   color: var(--primary-02);
-  line-height: 1.35rem;
+  line-height: 1.5;
 }
 
 @keyframes fadeIn {
@@ -225,17 +241,18 @@
 }
 
 @media (max-width: 500px) {
-  .carousel {
-    width: 260px;
+  .carouselWrapper {
+    flex-direction: column;
+    gap: 20px;
   }
 
   .carouselItem {
-    min-width: 260px;
+    padding: 0 10px;
   }
 
   .carouselBtn {
-    font-size: 1.1rem;
-    padding: 8px 12px;
+    width: 40px;
+    height: 40px;
   }
 }
 
@@ -255,56 +272,154 @@
     width: 120px;
     height: 120px;
   }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
 }
 
-.cardModern {
-  display: flex;
-  flex-direction: column;
-  background: linear-gradient(145deg, #ffffff, #f0f0f0);
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  border: 1px solid var(--goal-05);
+@media (max-width: 1024px) {
+  .carouselImage {
+    width: 100%;
+    height: auto;
+  }
+
+  .academicCard {
+    flex-direction: column;
+    height: auto;
+    padding: 16px;
+    text-align: center;
+  }
+
+  .carouselImageBox {
+    width: 100%;
+    height: auto;
+    margin-bottom: 16px;
+  }
+
+  .carouselWrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .carouselBtn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .cardContent {
+    padding: 14px;
+  }
+
+  .cardTitle {
+    font-size: 1.2rem;
+  }
+
+  .cardDescription {
+    font-size: 0.95rem;
+  }
+
+  .showButton {
+    font-size: 1rem;
+    padding: 12px 20px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
-.cardModern:hover {
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+@media (max-width: 768px) {
+  .squadTitle {
+    font-size: 1.5rem;
+  }
+
+  .carousel {
+    max-width: 100%;
+  }
+
+  .carouselItem {
+    min-width: 100%;
+  }
+
+  .academicTitle {
+    font-size: 1.4rem;
+  }
+
+  .academicCompany {
+    font-size: 0.95rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    padding: 10px;
+  }
+
+  .cardModern {
+    margin-bottom: 20px;
+  }
+
+  .cardTitle {
+    font-size: 1.1rem;
+  }
+
+  .cardDescription {
+    font-size: 0.9rem;
+  }
+
+  .select {
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+
+  .carouselWrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .carouselButtons {
+    margin: 0;
+  }
 }
 
-.cardImageWrapper {
-  width: 100%;
-  height: 160px;
-  overflow: hidden;
-  background-color: var(--absolute-light);
-}
+@media (max-width: 480px) {
+  .carouselImage {
+    width: 100%;
+    height: auto;
+  }
 
-.cardImage {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.3s ease;
-}
+  .academicTitle {
+    font-size: 1.3rem;
+  }
 
-.cardModern:hover .cardImage {
-  transform: scale(1.05);
-}
+  .academicCompany {
+    font-size: 0.9rem;
+  }
 
-.cardContent {
-  padding: 18px;
-  text-align: left;
-}
+  .showButton {
+    font-size: 0.95rem;
+    padding: 10px 16px;
+  }
 
-.cardTitle {
-  font-size: 1.3rem;
-  font-weight: 700;
-  color: var(--goal-07);
-  margin-bottom: 8px;
-}
+  .cardTitle {
+    font-size: 1rem;
+  }
 
-.cardDescription {
-  font-size: 1rem;
-  color: var(--primary-02);
-  line-height: 1.5;
-}
+  .cardDescription {
+    font-size: 0.85rem;
+  }
 
+  .carouselBtn {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+
+  .carouselWrapper {
+    gap: 10px;
+  }
+
+  .cardImageWrapper {
+    height: 140px;
+  }
+}

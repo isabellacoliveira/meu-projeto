@@ -39,7 +39,6 @@ function MainBanner() {
           <div className={styles.banners}>
 
             <p className={styles.cargo}>
-              <div>
                 <select
                   value={nivelCargo}
                   onChange={handleCargoChange}
@@ -48,7 +47,6 @@ function MainBanner() {
                   <option value="JR">ANL DE ENGENHARIA DE TI JR</option>
                   <option value="PL">ANL DE ENGENHARIA DE TI PL</option>
                 </select>
-              </div>
             </p>
 
             <p className={styles.cargo}>

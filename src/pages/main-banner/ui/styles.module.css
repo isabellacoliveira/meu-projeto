@@ -1,40 +1,21 @@
-.carousel{
-    width: 100%;
-    height: 200px;
+.certificacoes {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
 }
 
-.cert-title{
-    color: rgb(53, 53, 53);
+.itens {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  margin-right: 20px;
 }
 
-.sre{
-    width: 50px;
-    height: 50px;
-    margin: 10px 10px 10px 10px;
-    gap: 10px;
-    margin-top: 20px;    
-}
-
-.sree{
-    width: 70px;
-    height: 70px;
-    margin: 10px 10px 0px 10px;
-    gap: 10px;
-}
-
-.certificacoes{
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-}
-
-.itens{
-    align-items: center;
-    justify-content: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin-right: 20px;
+.sre {
+  width: 50px;
+  height: 50px;
+  margin: 20px 10px 10px 10px;
 }
 
 .me {
@@ -43,6 +24,7 @@
   height: 300px;
   margin-right: 40px;
   border: 4px solid rgb(56, 55, 55);
+  animation: pulse 3s infinite;
 }
 
 .banners {
@@ -64,15 +46,11 @@
   }
 }
 
-.me {
-  animation: pulse 3s infinite;
-}
-
 .fundo {
-  background-image: url('../../../assets/fundo-new.png'); 
+  background-image: url("../../../assets/fundo-new.png");
   background-repeat: no-repeat;
   background-position: right center;
-  background-size: contain; 
+  background-size: contain;
   padding: 20px;
   display: flex;
   flex-direction: row;
@@ -82,7 +60,6 @@
   color: var(--absolute-light);
   font-family: "Courier New", Courier, monospace;
 }
-
 
 @keyframes typing {
   0% {
@@ -114,118 +91,29 @@
   font-size: 30px;
   border-right: 2px solid black;
   animation: typing 4s steps(40, end) infinite, blink 0.75s step-end infinite;
-  font-family: "Courier New", Courier, monospace; 
+  font-family: "Courier New", Courier, monospace;
 }
 
 .cargo {
   background-color: var(--absolute-light);
-  border: 2px solid rgb(56, 55, 55); 
+  border: 2px solid rgb(56, 55, 55);
   border-radius: 8px;
   text-align: center;
   color: black;
-  padding: 8px 8px 8px 8px;
+  padding: 8px;
   width: 400px;
 }
 
-.skills {
-  width: 50px;
-  height: 50px;
-}
-
-.container_skills {
-  gap: 30px;
-  display: flex;
-  justify-content: center;
-  flex-direction: row;
-  margin: 20px;
-}
-
-.promo {
-  background-color: var(--soft-orange);
-  padding: 10px 10px 10px 10px;
+.selectCargo {
   width: 100%;
-  margin-top: 20px;
-  border-radius: 10px;
-  color: var(--absolute-light);
-}
-
-.promo:hover {
-  transform: translateY(-5px);
-}
-
-.arrow {
-  margin-left: 20px;
-  margin-top: 5px;
-  display: inline-block;
-  width: 10px;
-  height: 10px;
-  border-right: 2px solid black;
-  border-bottom: 2px solid black;
-  transform: rotate(45deg);
-  transition: transform 0.3s ease;
-}
-
-.up {
-  transform: rotate(-135deg);
-}
-
-.down {
-  transform: rotate(45deg);
-}
-
-.entregas {
-  font-size: 20px;
-  padding-right: 10px;
-  padding-left: 20px;
-}
-
-.selected {
-  background-color: orange;
-  border-color: orange;
-  color: white;
-}
-
-.contribuicoes {
-  display: flex;
-  flex-direction: column;
-  margin: 20px 20px 20px 20px;
-  justify-content: center;
-}
-
-.tarefas {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
-  margin: 20px;
-}
-
-.container_tabela {
-  margin: 10px 10px 10px 10px;
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
-}
-
-.table-responsive-sm {
-  margin: 20px 20px 20px 20px !important;
-}
-
-.titulo {
+  padding: 4px;
+  border: none;
+  background: transparent;
   text-align: center;
-  padding: 30px 10px 10px 10px;
-}
-
-.aceleracao {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 20px;
 }
 
 @media (max-width: 500px) {
   .fundo {
-    display: flex;
     flex-direction: column;
     width: 100%;
     align-items: center;
@@ -243,29 +131,102 @@
     padding-top: 20px;
   }
 
-  .btn-group {
-    display: flex;
+  .cargo {
+    width: 90%;
+  }
+
+  .certificacoes {
+    flex-wrap: wrap;
+  }
+
+  .selectCargo {
+    font-size: 1rem;
+  }
+
+  .sre {
+    width: 60px;
+    height: 60px;
+    margin: 14px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .fundo {
     flex-direction: column;
+    height: auto;
+    padding: 40px 20px;
+    text-align: center;
   }
 
-.container_tabela {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  width: 100%;
-  align-items: center;
-  justify-items: center;
-  gap: 20px;
+  .me {
+    width: 250px;
+    height: 250px;
+    margin-bottom: 20px;
+  }
+
+  .banners {
+    align-items: center;
+  }
+
+  .cargo {
+    width: 90%;
+    margin: 10px auto;
+  }
+
+  .certificacoes {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .itens {
+    margin-right: 0;
+  }
 }
 
-
-  .card{
-    width: 300px!important;
-    height: 530px!important;
+@media (max-width: 768px) {
+  .typing-text {
+    font-size: 22px;
   }
 
-  .card-title{
-    font-size: 25px!important;
+  .cargo {
+    font-size: 0.95rem;
+    padding: 6px;
+  }
+
+  .selectCargo {
+    font-size: 0.9rem;
+  }
+
+  .sre {
+    width: 50px;
+    height: 50px;
+    margin: 12px;
   }
 }
 
+@media (max-width: 375px) {
+  .me {
+    width: 180px;
+    height: 180px;
+  }
 
+  .typing-text {
+    font-size: 20px;
+  }
+
+  .cargo {
+    font-size: 0.9rem;
+  }
+
+  .selectCargo {
+    font-size: 0.85rem;
+  }
+
+  .sre {
+    width: 55px;
+    height: 55px;
+    margin: 12px;
+  }
+}
