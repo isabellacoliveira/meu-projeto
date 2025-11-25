@@ -558,4 +558,59 @@
   }
 }
 
+.smallImageWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+  flex-wrap: wrap;
+}
+
+.largeImageWrapper {
+  display: flex;
+  justify-content: center;
+  margin: 24px 0;
+}
+
+.smallImage {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.largeImage {
+  width: 500px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.sideBySideWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.textLeft {
+  flex: 1;
+  min-width: 280px;
+}
+
+.imageRightWrapper {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.imageRight {
+  width: 400px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+
 

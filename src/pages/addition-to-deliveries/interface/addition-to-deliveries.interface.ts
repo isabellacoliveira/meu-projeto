@@ -1,12 +1,13 @@
 export interface AdditionToDeliveriesItem {
   date: string;
-  certification?: string;
+  action?: string;
   project?: string;
   description: string[];
   images?: string[];
   peopleHelped?: PeopleHelped[];
   feedbacks?: Feedbacks[];
   comunity?: string;
+  cardIcon?: string;
 }
 
 export interface CentralMessage {

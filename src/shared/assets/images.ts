@@ -51,8 +51,14 @@ import pac from "../../assets/deliveries/filhos/pac.png";
 import resumo from "../../assets/deliveries/filhos/resumo.png";
 import saibaMais from "../../assets/deliveries/filhos/saiba-mais.png";
 import secrets from "../../assets/deliveries/filhos/secrets.png";
-import fundo from "../../assets/fundo-new.png"
-import playersBank from "../../assets/deliveries/others/playersbank.png"
+import fundo from "../../assets/fundo-new.png";
+import playersBank from "../../assets/deliveries/others/playersbank.png";
+import pdi from "../../assets/addicted-to-deliveries/pdi.png";
+import cloud from "../../assets/addicted-to-deliveries/clp.png";
+import developer from "../../assets/addicted-to-deliveries/daa.png";
+import solutions from "../../assets/addicted-to-deliveries/saa.png";
+import ia from "../../assets/addicted-to-deliveries/iaa.png";
+import microsoftTeams from "../../assets/addicted-to-deliveries/teams.png";
 
 export const Images = {
   logoItau,
@@ -109,5 +115,11 @@ export const Images = {
   saibaMais,
   secrets,
   fundo,
-  playersBank
+  playersBank,
+  pdi,
+  cloud,
+  developer,
+  solutions,
+  ia,
+  microsoftTeams,
 };

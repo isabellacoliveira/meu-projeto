@@ -18,7 +18,7 @@ export function AdditionToDeliveries() {
 
     const interval = setInterval(() => {
       setFeedbackSlide((prev) => (prev + 2 >= feedbacks.length ? 0 : prev + 2));
-    }, 3000);
+    }, 5000);
 
     return () => clearInterval(interval);
   }, [content, currentSlide]);
@@ -73,9 +73,9 @@ export function AdditionToDeliveries() {
     return (
       <div className={styles.carouselWrapper}>
         <div className={styles.carouselImageBox}>
-          {content?.data?.[currentSlide]?.images?.[0] && (
+          {currentItem.cardIcon && (
             <img
-              src={content.data![currentSlide].images![0]}
+              src={currentItem.cardIcon}
               alt="Imagem do card"
               className={styles.carouselImage}
             />
@@ -89,11 +89,46 @@ export function AdditionToDeliveries() {
 
           <div className={styles.cardContentSplit}>
             <div className={styles.leftContent}>
-              <h3>{currentItem?.certification || currentItem?.project}</h3>
+              <h3>{currentItem?.action || currentItem?.project}</h3>
 
               {currentItem?.description?.map((desc, i) => (
                 <p key={i}>{desc}</p>
               ))}
+
+              {currentItem?.images &&
+                currentItem.images.length > 0 &&
+                (currentItem?.action === "Organização de Grupo de PDI" ? (
+                  <div className={styles.sideBySideWrapper}>
+                    <div className={styles.imageRightWrapper}>
+                      <img
+                        src={currentItem.images[0]}
+                        alt={`Imagem relacionada a ${currentItem.action}`}
+                        className={styles.imageRight}
+                      />
+                    </div>
+                  </div>
+                ) : (
+                  <div
+                    className={
+                      currentItem?.action === "Ajuda Individual PDI"
+                        ? styles.largeImageWrapper
+                        : styles.smallImageWrapper
+                    }
+                  >
+                    {currentItem.images.map((imgSrc, index) => (
+                      <img
+                        key={index}
+                        src={imgSrc}
+                        alt={`Imagem relacionada a ${currentItem.action}`}
+                        className={
+                          currentItem?.action === "Ajuda Individual PDI"
+                            ? styles.largeImage
+                            : styles.smallImage
+                        }
+                      />
+                    ))}
+                  </div>
+                ))}
 
               {currentItem?.comunity && (
                 <p className={styles.orange}>

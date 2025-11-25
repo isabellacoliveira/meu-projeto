@@ -424,17 +424,18 @@ export const content = {
     data: [
       {
         date: "Desde maio 2025",
-        certification: "Grupos de Estudo AWS",
+        action: "Grupos de Estudo AWS",
+        cardIcon: Images.awsLogo,
         description: [
-          "Organizei grupos de estudo via Microsoft Teams para que as pessoas praticassem os simulados da AWS para realizar o exame.", 
+          "Organizei grupos de estudo via Microsoft Teams para que as pessoas praticassem os simulados da AWS para realizar o exame.",
           "- Objetivo: Incentivar o estudo e preparação para as certificações AWS através de encontros regulares e prática de simulados semanalmente via Teams.",
           "- Frequência: Realizamos dois encontros semanais focados na prática de simulados.",
         ],
         images: [
-          Images.awsLogo,
-          Images.awsLogo,
-          Images.awsLogo,
-          Images.awsLogo,
+          Images.cloud,
+          Images.developer,
+          Images.ia,
+          Images.solutions,
         ],
         peopleHelped: [
           {
@@ -501,8 +502,8 @@ export const content = {
         ],
       },
       {
-        date: "2025-03",
-        certification: "Grupo de Estudos de Frontend - Owner/Mentora",
+        date: "Desde março de 2025",
+        action: "Grupo de Estudos de Frontend - Owner/Mentora",
         description: [
           "- Mentoria de frontend e Angular para os analistas internos do Itaú (itubers, terceiros, estagiários, etc).",
           "- Encontros remotos via Teams para passagem de conteúdo e troca de conhecimento.",
@@ -510,18 +511,64 @@ export const content = {
         comunity: "116 participantes",
       },
       {
-        date: "2025-05",
-        certification: "Organização de Grupo de PDI",
-        description: [
-          "- Encontros mensais via Microsoft Teams para incentivar os analistas a compartilharem seus PDIs, servindo de auxílio para outras pessoas construírem os seus próprios",
+        date: "Desde julho de 2025",
+        action: "Ajuda Individual PDI",
+        // garantir que todas as imagens tenham o alt
+        images: [
+          Images.pdi
         ],
-        comunity: "98 participantes",
-      },
-      {
-        date: "2025-07",
-        certification: "Ajuda Individual PDI",
         description: [
           "- Ajudei analistas individualmente com a construção de seus PDIs",
+          "- Mentorias realizadas via Microsoft Teams com foco em carreira e desenvolvimento",
+        ],
+        peopleHelped: [
+          {
+            certificate: "Estagiários",
+            participants: "7,14%",
+            textExtra: "ajudados",
+          },
+          {
+            certificate: "Analistas Júniores",
+            participants: "5,36%",
+            textExtra: "ajudados",
+          },
+          {
+            certificate: "Analistas Plenos",
+            participants: "5,36%",
+            textExtra: "ajudados",
+          },
+        ],
+        feedbacks: [
+          {
+            people: "Gustavo Gomes Portela",
+            date: "2025-07",
+            message:
+              "Excelentel Estava com muitas dúvidas sobre o caminho que queria seguir para a minha carreira profissional, e acredito que, a Isa foi fundamental para ajudar a organizar os meus objetivos e pensar em plano de ação para atingir as minhas metas!)"
+          },
+          {
+            people: "Evelin Gomes Silva Karolina",
+            date: "2025-07",
+            message:
+              "Foi uma experiência acolhedora, Isa é uma pessoa muito solicita e inspiradoral Ouviu minha história e objetivos e está me ajudando a desenhar o caminho até lá. No entanto, ainda preciso de mais tempo dos proxmos passos para trazer um feedback mais completo, que aposto que será super positivo. )",
+          },
+          {
+            people: "Geovanna Moura",
+            date: "2025-07",
+            message:
+              "Muito boa, tenho exatamente o apoio q eu precisava para conseguir evoluirt As Isa é uma pessoa maravilhosa e que tem uma ótima didática."
+          },
+          {
+            people: "Diego da Silva Santana",
+            date: "2025-07",
+            message:
+             "Tive uma experiência incrivel! A mentoria foi essencial para esclarecer minhas dúvidas e me orientar no inicio do meu PDI Parabéns pelo excelente trabalho ",
+          },
+          {
+            people: "Bárbara da Costa Pereira",
+            date: "2025-07",
+            message:
+              "A experiência foi ótima, a Isabella me ajudou a definir o conteúdo de forma estratégica para atingir os conhecimentos que identificamos que precisava me aprofundas tecnicamente"
+          },
         ],
       },
     ],
