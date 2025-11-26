@@ -1,15 +1,3 @@
-.content {
-  width: 100%;
-  margin: 0 20px 0 20px;
-}
-
-.title {
-  color: var(--neutral-00);
-  font-size: 1.6rem;
-  font-weight: 600;
-  margin-bottom: 2rem;
-  text-align: left;
-}
 
 .timeline {
   position: relative;
@@ -171,3 +159,35 @@
   }
 }
 
+.content {
+  width: 100%;
+  margin: 0 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  color: var(--neutral-00);
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.filterWrapper {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.communitySelect {
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 2px solid var(--open);
+  background-color: var(--absolute-light);
+  color: var(--primary-01);
+  font-weight: 500;
+  max-width: 300px;
+}

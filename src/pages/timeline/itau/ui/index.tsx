@@ -8,6 +8,7 @@ const contentService = new ContentService();
 
 export function ItauTimeline() {
   const [timelineContent, setTimelineContent] = useState<ItauTimelineContent>();
+  const [selectedCommunity, setSelectedCommunity] = useState<string>("Abertura de Contas PF");
 
   useEffect(() => {
     const data = contentService.getContent<ItauTimelineContent>(
@@ -17,36 +18,55 @@ export function ItauTimeline() {
   }, []);
 
   return (
-    <div className={styles.content}>
-      <h2 className={styles.title}>{timelineContent?.title}</h2>
+    <>
+      <div className={styles.content}>
+        <h2 className={styles.title}>{timelineContent?.title}</h2>
 
-      <div className={styles.timeline}>
-        {timelineContent?.data.map((item, index) => (
-          <div className={styles.timelineItem} key={index}>
-            <div className={styles.timelineMarker}>
-              <span className={styles.timelineDate}>{item.date}</span>
-            </div>
+        <div className={styles.filterWrapper}>
+          {/* <label htmlFor="communityFilter">Filtrar por comunidade:</label> */}
+          <select
+            id="communityFilter"
+            value={selectedCommunity}
+            onChange={(e) => setSelectedCommunity(e.target.value)}
+            className={styles.communitySelect}
+          >
+            <option value="Abertura de Contas PF">Abertura de Contas PF</option>
+            <option value="Seguros PF">Seguros PF</option>
+          </select>
+        </div>
 
-            <div className={styles.timelineContent}>
-              <h3>
-                {item.position || item.project || item.certification}
-              </h3>
+        <div className={styles.timeline}>
+          {timelineContent?.data
+            .filter((item) =>
+              selectedCommunity === "Todas"
+                ? true
+                : item.comunity === selectedCommunity
+            )
+            .map((item, index) => (
+              <div className={styles.timelineItem} key={index}>
+                <div className={styles.timelineMarker}>
+                  <span className={styles.timelineDate}>{item.date}</span>
+                </div>
 
-              <ul>
-                {item.description.map((desc, i) => (
-                  <li key={i}>{desc}</li>
-                ))}
-              </ul>
+                <div className={styles.timelineContent}>
+                  <h3>{item.position || item.project || item.certification}</h3>
 
-              {item.comunity && (
-                <p className={styles.timelineComunity}>
-                  <strong>{timelineContent?.text}</strong> {item.comunity}
-                </p>
-              )}
-            </div>
-          </div>
-        ))}
+                  <ul>
+                    {item.description.map((desc, i) => (
+                      <li key={i}>{desc}</li>
+                    ))}
+                  </ul>
+
+                  {item.comunity && (
+                    <p className={styles.timelineComunity}>
+                      <strong>{timelineContent?.text}</strong> {item.comunity}
+                    </p>
+                  )}
+                </div>
+              </div>
+            ))}
+        </div>
       </div>
-    </div>
+    </>
   );
 }
