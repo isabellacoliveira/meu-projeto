@@ -82,6 +82,32 @@ export function AdditionToDeliveries() {
           )}
         </div>
 
+        <div className={styles.carouselWrapper}>
+          <div className={styles.carouselButtons}>
+            <button
+              className={styles.carouselBtn}
+              onClick={() =>
+                setCurrentSlide((prev) =>
+                  prev === 0 ? content.data.length - 1 : prev - 1
+                )
+              }
+            >
+              ←
+            </button>
+
+            <button
+              className={styles.carouselBtn}
+              onClick={() =>
+                setCurrentSlide((prev) =>
+                  prev === content.data.length - 1 ? 0 : prev + 1
+                )
+              }
+            >
+              →
+            </button>
+          </div>
+        </div>
+
         <div className={styles.carouselCard}>
           <div className={styles.timelineMarker}>
             <span className={styles.timelineDate}>{currentItem?.date}</span>
@@ -91,16 +117,20 @@ export function AdditionToDeliveries() {
             <div className={styles.leftContent}>
               <h3>{currentItem?.action || currentItem?.project}</h3>
 
-              {currentItem?.description?.map((desc, i) => {
-                const hasEmoji = /[\uD800-\uDBFF][\uDC00-\uDFFF]/.test(desc);
-                return hasEmoji ? (
-                  <div key={i} className={styles.emojiCard}>
-                    <p>{desc}</p>
-                  </div>
-                ) : (
-                  <p key={i}>{desc}</p>
-                );
-              })}
+              <div className={styles.timelineRow}>
+                {currentItem?.description?.map((desc, i) => {
+                  const hasEmoji = /[\uD800-\uDBFF][\uDC00-\uDFFF]/.test(desc);
+                  return hasEmoji ? (
+                    <div key={i} className={styles.timelineCard}>
+                      <p>{desc}</p>
+                    </div>
+                  ) : (
+                    <p key={i} className={styles.timelineIntro}>
+                      {desc}
+                    </p>
+                  );
+                })}
+              </div>
 
               {currentItem?.images &&
                 currentItem.images.length > 0 &&

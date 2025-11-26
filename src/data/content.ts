@@ -498,6 +498,7 @@ export const content = {
       },
       {
         date: "Desde março de 2025",
+        cardIcon: Images.angularLogo,
         action: "Grupo de Estudos de Frontend - Owner/Mentora",
         description: [
           "- Mentoria de frontend e Angular para os analistas internos do Itaú (itubers, terceiros, estagiários, etc).",

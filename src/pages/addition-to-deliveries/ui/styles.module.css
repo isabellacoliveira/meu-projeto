@@ -458,3 +458,46 @@
   }
 }
 
+.carouselButtons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.carouselBtn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--open);
+  background-color: var(--absolute-light);
+  color: var(--open);
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.carouselBtn:hover {
+  background-color: var(--open);
+  color: white;
+  transform: scale(1.05);
+}
+
+.carouselBtn:active {
+  transform: scale(0.95);
+}
+
+@media (max-width: 600px) {
+  .carouselBtn {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .carouselButtons {
+    gap: 14px;
+  }
+}
+
