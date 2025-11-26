@@ -91,9 +91,16 @@ export function AdditionToDeliveries() {
             <div className={styles.leftContent}>
               <h3>{currentItem?.action || currentItem?.project}</h3>
 
-              {currentItem?.description?.map((desc, i) => (
-                <p key={i}>{desc}</p>
-              ))}
+              {currentItem?.description?.map((desc, i) => {
+                const hasEmoji = /[\uD800-\uDBFF][\uDC00-\uDFFF]/.test(desc);
+                return hasEmoji ? (
+                  <div key={i} className={styles.emojiCard}>
+                    <p>{desc}</p>
+                  </div>
+                ) : (
+                  <p key={i}>{desc}</p>
+                );
+              })}
 
               {currentItem?.images &&
                 currentItem.images.length > 0 &&

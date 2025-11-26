@@ -431,12 +431,7 @@ export const content = {
           "- Objetivo: Incentivar o estudo e preparação para as certificações AWS através de encontros regulares e prática de simulados semanalmente via Teams.",
           "- Frequência: Realizamos dois encontros semanais focados na prática de simulados.",
         ],
-        images: [
-          Images.cloud,
-          Images.developer,
-          Images.ia,
-          Images.solutions,
-        ],
+        images: [Images.cloud, Images.developer, Images.ia, Images.solutions],
         peopleHelped: [
           {
             certificate: "AWS Cloud Pratictioner",
@@ -514,9 +509,7 @@ export const content = {
         date: "Desde julho de 2025",
         action: "Ajuda Individual PDI",
         // garantir que todas as imagens tenham o alt
-        images: [
-          Images.pdi
-        ],
+        images: [Images.pdi],
         description: [
           "- Ajudei analistas individualmente com a construção de seus PDIs",
           "- Mentorias realizadas via Microsoft Teams com foco em carreira e desenvolvimento",
@@ -543,7 +536,7 @@ export const content = {
             people: "Gustavo Gomes Portela",
             date: "2025-07",
             message:
-              "Excelentel Estava com muitas dúvidas sobre o caminho que queria seguir para a minha carreira profissional, e acredito que, a Isa foi fundamental para ajudar a organizar os meus objetivos e pensar em plano de ação para atingir as minhas metas!)"
+              "Excelentel Estava com muitas dúvidas sobre o caminho que queria seguir para a minha carreira profissional, e acredito que, a Isa foi fundamental para ajudar a organizar os meus objetivos e pensar em plano de ação para atingir as minhas metas!)",
           },
           {
             people: "Evelin Gomes Silva Karolina",
@@ -555,20 +548,32 @@ export const content = {
             people: "Geovanna Moura",
             date: "2025-07",
             message:
-              "Muito boa, tenho exatamente o apoio q eu precisava para conseguir evoluirt As Isa é uma pessoa maravilhosa e que tem uma ótima didática."
+              "Muito boa, tenho exatamente o apoio q eu precisava para conseguir evoluirt As Isa é uma pessoa maravilhosa e que tem uma ótima didática.",
           },
           {
             people: "Diego da Silva Santana",
             date: "2025-07",
             message:
-             "Tive uma experiência incrivel! A mentoria foi essencial para esclarecer minhas dúvidas e me orientar no inicio do meu PDI Parabéns pelo excelente trabalho ",
+              "Tive uma experiência incrivel! A mentoria foi essencial para esclarecer minhas dúvidas e me orientar no inicio do meu PDI Parabéns pelo excelente trabalho ",
           },
           {
             people: "Bárbara da Costa Pereira",
             date: "2025-07",
             message:
-              "A experiência foi ótima, a Isabella me ajudou a definir o conteúdo de forma estratégica para atingir os conhecimentos que identificamos que precisava me aprofundas tecnicamente"
+              "A experiência foi ótima, a Isabella me ajudou a definir o conteúdo de forma estratégica para atingir os conhecimentos que identificamos que precisava me aprofundas tecnicamente",
           },
+        ],
+      },
+      {
+        date: "Setembro/Outubro 2025",
+        action: "Participação no Piloto de Seguros",
+        cardIcon: Images.logoItau,
+        description: [
+          "Selecionada pela equipe de Seguros + RH para participar do piloto de Seguros, consumindo trilhas de conteúdo e participando das agendas, contribuindo para a evolução do material dedicando 3h diárias aos treinamentos.",
+          "🧡 Cultura Itubers (24/09 a 02/10): Consumo das trilhas na plataforma da IOX e participação em encontro com analistas de pessoas. Durante o processo, forneci feedbacks e sugestões para a melhoria do piloto.",
+          "📘 Mercado de Seguros + Produtos (02/10 a 15/10): Participação das trilhas sobre Seguros PF e PJ, incluindo Vida, Prestamista, Celular, Residencial, RC e mais, com encontro para tirar dúvidas com analistas de pessoas.",
+          "📌 Topologia (Modelos de Comunidade), Produtos Digitais e Mecanismos JIP (15/10 a 21/10): Além do consumo das trilhas, participei de dinâmica presencial para construir o produto 'Visioning Vida' em 4h. Utilizamos engenharia de prompt e inteligência artificial para gerar OKRs, objetivos, entender necessidades dos clientes e ciclo de vida do produto.",
+          "📚 Trilhas finais (21/10 a 24/10): Conteúdos sobre Storytelling e Copilot, com cerimônia de encerramento via Microsoft Teams.",
         ],
       },
     ],
