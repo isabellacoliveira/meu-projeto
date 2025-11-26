@@ -228,6 +228,18 @@ export const content = {
         ],
         comunity: "Seguros PF",
       },
+      {
+        date: "09/2025",
+        certification: "AWS – Solutions Architect",
+        description: ["Tirou a certificação AWS – Solutions Architect"],
+        comunity: "Seguros PF",
+      },
+      {
+        date: "10/2025",
+        certification: "Participação no Piloto de Seguros PF",
+        description: ["Participou dos treinamentos piloto de Seguros PF com opiniões e entrando nos encontros para discutir sobre tópicos abordados"],
+        comunity: "Seguros PF",
+      },
     ],
     text: "Comunidade:",
   },
