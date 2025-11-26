@@ -18,6 +18,7 @@ function AppRoutes() {
           <Route path="/timeline" element={<Timeline />} />
           <Route path="/alem-das-entregas" element={<AdditionToDeliveries />} />
           <Route path="/palestras-apresentacoes" element={<LecturesPresentation />} />
+          <Route path="/feedbacks" element={<LecturesPresentation />} />
         </Route>
         <Route path="/*" element={<Deliveries />} />
       </Routes>

@@ -23,7 +23,6 @@ export function ItauTimeline() {
         <h2 className={styles.title}>{timelineContent?.title}</h2>
 
         <div className={styles.filterWrapper}>
-          {/* <label htmlFor="communityFilter">Filtrar por comunidade:</label> */}
           <select
             id="communityFilter"
             value={selectedCommunity}
