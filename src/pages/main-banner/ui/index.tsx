@@ -24,7 +24,7 @@ function MainBanner() {
     setNivelCargo(selected);
 
     if (selected === "JR") {
-      window.location.href = "https://minhas-entregas-itau.vercel.app/";
+      window.location.href = "https://meu-portfolio-itau-junior.vercel.app/";
     }
   };
 
