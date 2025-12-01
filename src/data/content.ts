@@ -601,6 +601,7 @@ export const content = {
       },
       { title: "Linha do Tempo", routeToNavigate: "timeline" },
       { title: "Além das entregas", routeToNavigate: "alem-das-entregas" },
+      { title: "Feedbacks", routeToNavigate: "feedbacks" },
     ],
     firstButton: {
       image: Images.logoItau,
