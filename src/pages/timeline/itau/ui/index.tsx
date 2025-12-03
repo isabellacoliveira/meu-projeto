@@ -57,7 +57,7 @@ export function ItauTimeline() {
                   </ul>
 
                   {item.comunity && (
-                    <p className={styles.timelineComunity}>
+                    <p className={styles.timelineComunity} >
                       <strong>{timelineContent?.text}</strong> {item.comunity}
                     </p>
                   )}
@@ -69,3 +69,5 @@ export function ItauTimeline() {
     </>
   );
 }
+
+      

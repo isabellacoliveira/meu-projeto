@@ -12,7 +12,7 @@ export function LecturesPresentation() {
     talks_2025_market: [],
   });
 
-  const [selected, setSelected] = useState<"itau" | "market">("itau");
+  const [selected, setSelected] = useState<"itau" | "market">("market");
 
   useEffect(() => {
     const itau = contentService.getContent<LectureItem[]>(ContentKey.TALKS_ITAU);

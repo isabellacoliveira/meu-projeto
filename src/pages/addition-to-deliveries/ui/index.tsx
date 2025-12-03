@@ -200,6 +200,7 @@ export function AdditionToDeliveries() {
           {content.data.map((_, index) => (
             <span
               key={index}
+              data-testid={`dot-${index}`}
               className={`${styles.dot} ${
                 index === currentSlide ? styles.activeDot : ""
               }`}

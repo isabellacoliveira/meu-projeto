@@ -45,7 +45,9 @@ export function Timeline() {
         </button>
       </div>
 
-      <div className={styles.timelineArea}>{renderTimeline()}</div>
+      <div className={styles.timelineArea} data-testid="timeline-area">
+        {renderTimeline()}
+      </div>{" "}
     </div>
   );
 }

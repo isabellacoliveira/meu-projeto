@@ -37,12 +37,12 @@ export const content = {
         title: "Engenharia do Caos Trained",
         description: "Engenharia do Caos Trained",
       },
-      {
-        identificator: 5,
-        image: Images.logoItau,
-        title: "API Owner",
-        description: "API Owner",
-      },
+      // {
+      //   identificator: 5,
+      //   image: Images.logoItau,
+      //   title: "API Owner",
+      //   description: "API Owner",
+      // },
       {
         identificator: 6,
         image: Images.certificadoSolutions,

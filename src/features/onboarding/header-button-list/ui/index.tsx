@@ -1,7 +1,7 @@
 import Container from "react-bootstrap/Container";
 import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
-import styles from "./styles.module.css"; 
+import styles from "./styles.module.css";
 import { Outlet, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { HeaderButtonsContent } from "../interface/header-buttons.interface";
@@ -9,30 +9,27 @@ import { ContentService } from "../../../../shared/services/content-service/Cont
 import { ContentKey } from "../../../../entities/ContentKey";
 import MainBanner from "../../../../pages/main-banner/ui";
 
-const contentService = new ContentService();
+interface HeaderButtonsListProps {
+  contentService?: ContentService; // INJEÇÃO opcional
+}
 
-function HeaderButtonsList() {
-  const [content, setContent] = useState<HeaderButtonsContent | null>(null);
-
+function HeaderButtonsList({ contentService = new ContentService() }: HeaderButtonsListProps) {
+  const [content, setContent] = useState<HeaderButtonsContent | null | undefined>(null);
   const navigate = useNavigate();
 
   useEffect(() => {
     const data = contentService.getContent<HeaderButtonsContent>(
       ContentKey.OTHER_CONTENTS
     );
-    if (data) {
-      setContent(data);
-    }
-  }, []);
+    setContent(data);
+  }, [contentService]);
 
   return (
     <>
       <Navbar expand="lg" className="custom-navbar">
         <Container>
           <Navbar.Brand
-            onClick={() =>
-              navigate(content?.firstButton?.routeToNavigate ?? "/")
-            }
+            onClick={() => navigate(content?.firstButton?.routeToNavigate ?? "/")}
           >
             <img
               src={content?.firstButton?.image}
@@ -42,6 +39,7 @@ function HeaderButtonsList() {
           </Navbar.Brand>
 
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
+
           <Navbar.Collapse id="basic-navbar-nav">
             <Nav className="me-auto">
               {content?.buttons.map((button, index) => (
@@ -57,6 +55,7 @@ function HeaderButtonsList() {
           </Navbar.Collapse>
         </Container>
       </Navbar>
+
       <MainBanner />
       <Outlet />
     </>

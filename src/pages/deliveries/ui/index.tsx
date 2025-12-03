@@ -105,11 +105,12 @@ export default function Deliveries() {
       {content && showEntregas && (
         <div>
           <div className={style.filterContainer}>
-            <label>Filtrar por Squad:</label>
+            <label htmlFor="squadSelect">Filtrar por Squad:</label>
             <select
               className={style.select}
               value={selectedSquad}
               onChange={(e) => setSelectedSquad(e.target.value)}
+              id="squadSelect"
             >
               {squadsAvailable.map((squad, index) => (
                 <option key={index} value={squad}>
